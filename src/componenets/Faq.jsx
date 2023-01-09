@@ -1,0 +1,119 @@
+import React, { useState } from "react";
+import { AiOutlineArrowUp } from "react-icons/ai";
+
+const Faq = (props) => {
+  return (
+    <div>
+      <div className="grid lg:grid-cols-2">
+        <div className="lg:py-16 px-8 py-5 md:px-20">
+          <div className=" relative w-[300px] md:w-[600px] overflow-hidden">
+            <input
+              type="checkbox"
+              className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10 "
+            />
+            <div className="bg-gray-100 rounded-md h-12 w-full pl-5 flex items-center">
+              <h1 className=" font-kalamehbold mx-auto text-base md:text-lg">
+                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
+              </h1>
+            </div>
+            <div className=" absolute top-3 left-3 transition-transform duration-500 rotate-180 peer-checked:rotate-0">
+              <AiOutlineArrowUp />
+            </div>
+            <div className="overflow-hidden rounded-md inner-border-2 border-gray-200 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
+              <div className="p-4">
+                <p className=" font-kalamehregular mx-auto text-right text-base">
+                  لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+                  استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و
+                  مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی
+                  تکنولوژی
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="lg:py-16 px-8 py-5 md:px-20">
+          <div className=" relative w-[300px] md:w-[600px] overflow-hidden">
+            <input
+              type="checkbox"
+              className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10 "
+            />
+            <div className="bg-gray-100 rounded-md h-12 w-full pl-5 flex items-center">
+              <h1 className=" font-kalamehbold mx-auto text-base md:text-lg">
+                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
+              </h1>
+            </div>
+            <div className=" absolute top-3 left-3 transition-transform duration-500 rotate-180 peer-checked:rotate-0">
+              <AiOutlineArrowUp />
+            </div>
+            <div className="overflow-hidden rounded-md inner-border-2 border-gray-200 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
+              <div className="p-4">
+                <p className=" font-kalamehregular mx-auto text-base text-right">
+                  لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+                  استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و
+                  مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی
+                  تکنولوژی
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="grid lg:grid-cols-2">
+        <div className="md:py-16 px-8 py-5 md:mt-[-75px] md:px-20">
+          <div className=" relative w-[300px] md:w-[600px] overflow-hidden">
+            <input
+              type="checkbox"
+              className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10 "
+            />
+            <div className="bg-gray-100 rounded-md h-12 w-full pl-5 flex items-center">
+              <h1 className=" font-kalamehbold mx-auto text-base md:text-lg">
+                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
+              </h1>
+            </div>
+            <div className=" absolute top-3 left-3 transition-transform duration-500 rotate-180 peer-checked:rotate-0">
+              <AiOutlineArrowUp />
+            </div>
+            <div className="overflow-hidden rounded-md inner-border-2 border-gray-200 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
+              <div className="p-4">
+                <p className=" font-kalamehregular mx-auto text-base text-right">
+                  لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+                  استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و
+                  مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی
+                  تکنولوژی
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="lg:py-16 py-5 px-8 md:mt-[-75px] md:px-20">
+          <div className=" relative w-[300px] md:w-[600px] overflow-hidden">
+            <input
+              type="checkbox"
+              className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10 "
+            />
+            <div className="bg-gray-100 rounded-md h-12 w-full pl-5 flex items-center">
+              <h1 className=" font-kalamehbold mx-auto text-base md:text-lg">
+                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
+              </h1>
+            </div>
+            <div className=" absolute top-3 left-3 transition-transform duration-500 rotate-180 peer-checked:rotate-0">
+              <AiOutlineArrowUp />
+            </div>
+            <div className="overflow-hidden rounded-md inner-border-2 border-gray-200 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
+              <div className="p-4">
+                <p className=" font-kalamehregular mx-auto text-base text-right	">
+                  لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+                  استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و
+                  مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی
+                  تکنولوژی
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Faq;

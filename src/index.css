@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: 'KALAMEH-BLACK';
+    src: url('./font/KalamehWeb_Black.ttf');
+}
+@font-face {
+    font-family: 'KALAMEH-BOLD';
+    src: url('./font/KalamehWeb_Bold.ttf');
+}
+@font-face {
+    font-family: 'KALAMEH-REGULAR';
+    src: url('./font/KalamehWeb_Regular.ttf');
+}
+@font-face {
+    font-family: 'KALAMEH-THIN';
+    src: url('./font/KalamehWeb_thin.ttf');
+}
