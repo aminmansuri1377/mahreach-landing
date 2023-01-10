@@ -9,9 +9,9 @@ const Faq = (props) => {
           <div className=" relative w-[300px] md:w-[600px] overflow-hidden">
             <input
               type="checkbox"
-              className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10 "
+              className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10  "
             />
-            <div className="bg-white border-2 border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center">
+            <div className="bg-white border-[1px] border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center ">
               <h1 className=" font-kalamehbold mx-auto text-base md:text-lg">
                 لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
               </h1>
@@ -19,7 +19,7 @@ const Faq = (props) => {
             <div className=" absolute top-3 left-3 transition-transform duration-500 rotate-180 peer-checked:rotate-0">
               <AiOutlineArrowUp />
             </div>
-            <div className="overflow-hidden rounded-[25px] inner-border-2 border-gray-100 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
+            <div className="overflow-hidden rounded-[25px] inner-border-[1px] border-gray-100 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
               <div className="p-4">
                 <p className=" font-kalamehregular mx-auto text-right text-base">
                   لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
@@ -37,7 +37,7 @@ const Faq = (props) => {
               type="checkbox"
               className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10 "
             />
-            <div className="bg-white border-2 border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center">
+            <div className="bg-white border-[1px] border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center">
               <h1 className=" font-kalamehbold mx-auto text-base md:text-lg">
                 لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
               </h1>
@@ -45,7 +45,7 @@ const Faq = (props) => {
             <div className=" absolute top-3 left-3 transition-transform duration-500 rotate-180 peer-checked:rotate-0">
               <AiOutlineArrowUp />
             </div>
-            <div className="overflow-hidden rounded-[25px] inner-border-2 border-gray-200 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
+            <div className="overflow-hidden rounded-[25px] inner-border-[1px] border-gray-200 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
               <div className="p-4">
                 <p className=" font-kalamehregular mx-auto text-base text-right">
                   لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
@@ -65,7 +65,7 @@ const Faq = (props) => {
               type="checkbox"
               className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10 "
             />
-            <div className="bg-white border-2 border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center">
+            <div className="bg-white border-[1px] border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center">
               <h1 className=" font-kalamehbold mx-auto text-base md:text-lg">
                 لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
               </h1>
@@ -73,7 +73,7 @@ const Faq = (props) => {
             <div className=" absolute top-3 left-3 transition-transform duration-500 rotate-180 peer-checked:rotate-0">
               <AiOutlineArrowUp />
             </div>
-            <div className="overflow-hidden rounded-[25px] inner-border-2 border-gray-200 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
+            <div className="overflow-hidden rounded-[25px] inner-border-[1px] border-gray-200 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
               <div className="p-4">
                 <p className=" font-kalamehregular mx-auto text-base text-right">
                   لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
@@ -91,7 +91,7 @@ const Faq = (props) => {
               type="checkbox"
               className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10 "
             />
-            <div className="bg-white border-2 border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center">
+            <div className="bg-white border-[1px] border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center">
               <h1 className=" font-kalamehbold mx-auto text-base md:text-lg">
                 لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
               </h1>
@@ -99,7 +99,7 @@ const Faq = (props) => {
             <div className=" absolute top-3 left-3 transition-transform duration-500 rotate-180 peer-checked:rotate-0">
               <AiOutlineArrowUp />
             </div>
-            <div className="overflow-hidden rounded-[25px] inner-border-2 border-gray-200 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
+            <div className="overflow-hidden rounded-[25px] inner-border-[1px] border-gray-200 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
               <div className="p-4">
                 <p className=" font-kalamehregular mx-auto text-base text-right	">
                   لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
