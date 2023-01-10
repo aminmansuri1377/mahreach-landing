@@ -19,6 +19,7 @@ const A = () => {
     >
       <div className="h-[250px] w-[250px] md:h-[300px] md:w-[300px] mt-5 mx-auto">
         <Lottie options={defaultOptions} />
+        {/* <ReactPlayer url={Webm} playing={true} loop={true} /> */}
       </div>
       <h1 className=" font-kalamehbold text-3xl p-2 mt-8">
         مدیریت همزمان کمپین ها

@@ -39,7 +39,7 @@ const Structure = (props) => {
           </div>
           <button
             className="l text-center border-2 border-white rounded-full px-20 py-2 md:px-32 md:py-4 lg:px-96 lg:py-5 mx-auto justify-center
-          text-xl text-white font-kalamehbold  hover:bg-white hover:text-[#2B2845] hover:inner-border-2 inner-border-[#2B2845]"
+          text-xl text-white font-kalamehbold  hover:bg-white hover:text-[#2B2845] hover:inner-border-2 inner-border-[#2B2845] duration-500"
           >
             ورود به اپلیکیشن
           </button>

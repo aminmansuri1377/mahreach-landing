@@ -30,7 +30,7 @@ const Hero = (props) => {
         </p>
         <button
           className="lg:w-[350px] w-[300px] mx-auto border-2 border-[#2B2845] rounded-full py-4 justify-center text-xl lg:text-2xl
-        hover:bg-[#2B2845] hover:text-white hover:inner-border-2 inner-border-white font-kalamehbold "
+        hover:bg-[#2B2845] hover:text-white hover:inner-border-2 inner-border-white duration-500 font-kalamehbold "
         >
           ورود به اپلیکیشن
         </button>
