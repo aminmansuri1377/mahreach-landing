@@ -1,0 +1,23 @@
+stages:
+  - build
+  - deploy
+build:
+  stage: build
+  tags:
+    - shell
+    - de
+  script:
+    - docker login -u gitlab-ci-token -p $CI_BUILD_TOKEN $CI_REGISTRY_IMAGE
+    - docker build --tag $CI_REGISTRY_IMAGE:$CI_COMMIT_SHORT_SHA --tag $CI_REGISTRY_IMAGE:latest .
+    - docker push $CI_REGISTRY_IMAGE --all-tags
+deploy:
+  variables:
+    GIT_STRATEGY: none
+  stage: deploy
+  tags:
+    - shell
+    - de
+  script:
+    - docker login -u gitlab-ci-token -p $CI_BUILD_TOKEN $CI_REGISTRY_IMAGE
+    - docker container rm -f magreach-landing || true
+    - docker run -d -p 8082:80 --network bridge-01 --hostname magreach-landing --name magreach-landing $CI_REGISTRY_IMAGE:$CI_COMMIT_SHORT_SHA
