@@ -15,7 +15,7 @@ const Hero = (props) => {
   return (
     <div className="text-black text-sm text- grid md:grid-cols-2">
       <div className=" mt-20">
-        <Lottie options={defaultOptions} />
+        <Lottie options={defaultOptions} isClickToPauseDisabled />
       </div>
       <div className=" justify-center m-auto text-center ">
         <h1 className="text-black text-2xl lg:text-[38px] font-kalamehbold">

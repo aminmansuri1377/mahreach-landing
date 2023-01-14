@@ -18,7 +18,7 @@ const D = () => {
         text-center lg:ml-80 md:ml-10 lg:mt-[60px] "
     >
       <div className="h-[250px] w-[250px] md:h-[300px] md:w-[350px]">
-        <Lottie options={defaultOptions} />
+        <Lottie options={defaultOptions} isClickToPauseDisabled />
       </div>
       <h1 className=" font-kalamehbold text-3xl p-2 mt-10">دریافت پول مطمئن</h1>
       <h2 className=" font-kalamehregular text-xl p-2">

@@ -18,7 +18,7 @@ const A = () => {
         text-center md:absolute lg:right-80 lg:mt-[-60px] right-0 mt-[-50px] justify-center "
     >
       <div className="h-[250px] w-[250px] md:h-[300px] md:w-[300px] mt-5 mx-auto">
-        <Lottie options={defaultOptions} />
+        <Lottie options={defaultOptions} isClickToPauseDisabled />
         {/* <ReactPlayer url={Webm} playing={true} loop={true} /> */}
       </div>
       <h1 className=" font-kalamehbold text-3xl p-2 mt-8">
