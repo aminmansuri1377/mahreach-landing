@@ -1,6 +1,8 @@
 import React from "react";
 import Lottie from "react-lottie";
 import header from "../img/header.json";
+import Header from "../img/Header.webm";
+import ReactPlayer from "react-player";
 
 const Hero = (props) => {
   const defaultOptions = {
@@ -15,7 +17,11 @@ const Hero = (props) => {
   return (
     <div className="text-black text-sm text- grid md:grid-cols-2">
       <div className=" mt-20">
-        <Lottie options={defaultOptions} isClickToPauseDisabled />
+        {/* <Lottie options={defaultOptions} isClickToPauseDisabled /> */}
+        {/* <ReactPlayer url={Header} loop={true} playing={true} /> */}
+        <video controls width="100%">
+          <source src={Header} type="video/webm" />
+        </video>
       </div>
       <div className=" justify-center m-auto text-center ">
         <h1 className="text-black text-2xl lg:text-[38px] font-kalamehbold">
