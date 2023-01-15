@@ -19,10 +19,10 @@ const C = () => {
         text-center md:absolute lg:right-80 lg:mt-[-60px] right-0 mt-0"
     >
       <div className="h-[250px] w-[250px] md:h-[300px] md:w-[300px]">
-        {/* <Lottie options={defaultOptions} isClickToPauseDisabled /> */}
-        <video preload="auto" loop={true} autoPlay={true}>
+        <Lottie options={defaultOptions} isClickToPauseDisabled />
+        {/* <video preload="auto" loop={true} autoPlay={true}>
           <source src={image04} type="video/webm"></source>
-        </video>
+        </video> */}
       </div>
       <h1 className=" font-kalamehbold text-3xl p-2 mt-8">لیست تبلیغات</h1>
       <h2 className=" font-kalamehregular text-xl p-2">

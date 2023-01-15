@@ -18,17 +18,17 @@ const Hero = (props) => {
   return (
     <div className="text-black text-sm text- grid md:grid-cols-2">
       <div className=" mt-20">
-        {/* <Lottie options={defaultOptions} isClickToPauseDisabled /> */}
+        <Lottie options={defaultOptions} isClickToPauseDisabled />
         {/* <ReactPlayer url={Header} loop={true} playing={true} /> */}
 
-        <video
+        {/* <video
           preload="auto"
           loop={true}
           autoPlay={true}
           className="figure-img img-fluid rounded img-thumbnail"
         >
           <source src={Header} type="video/webm"></source>
-        </video>
+        </video> */}
       </div>
       <div className=" justify-center m-auto text-center ">
         <h1 className="text-black text-2xl lg:text-[38px] font-kalamehbold">

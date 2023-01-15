@@ -21,10 +21,10 @@ const B = () => {
     text-center lg:ml-80 lg:mt-[60px] "
     >
       <div className="h-[250px] w-[250px] md:h-[350px] md:w-[350px]">
-        {/* <Lottie options={defaultOptions} isClickToPauseDisabled /> */}
-        <video preload="auto" loop={true} autoPlay={true}>
+        <Lottie options={defaultOptions} isClickToPauseDisabled />
+        {/* <video preload="auto" loop={true} autoPlay={true}>
           <source src={image02} type="video/webm"></source>
-        </video>
+        </video> */}
       </div>
       <h1 className="pt-8 font-kalamehbold text-3xl p-2">یادآور کمپین ها</h1>
       <h2 className=" font-kalamehregular text-xl p-2">دیگه هیچی یادت نمیره</h2>
