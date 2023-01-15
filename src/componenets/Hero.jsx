@@ -3,6 +3,7 @@ import Lottie from "react-lottie";
 import header from "../img/header.json";
 import Header from "../img/Header.webm";
 import ReactPlayer from "react-player";
+import { Player, ControlBar } from "video-react";
 
 const Hero = (props) => {
   const defaultOptions = {
@@ -19,9 +20,9 @@ const Hero = (props) => {
       <div className=" mt-20">
         {/* <Lottie options={defaultOptions} isClickToPauseDisabled /> */}
         {/* <ReactPlayer url={Header} loop={true} playing={true} /> */}
-        <video controls width="100%">
-          <source src={Header} type="video/webm" />
-        </video>
+        <Player autoPlay={true}>
+          <source src={Header} />
+        </Player>
       </div>
       <div className=" justify-center m-auto text-center ">
         <h1 className="text-black text-2xl lg:text-[38px] font-kalamehbold">
