@@ -8,7 +8,7 @@ import Avatar from "../img/Avatar.png";
 
 const Costumer = (orops) => {
   return (
-    <div className="text-center py-10 px-5  bg-gradient-to-b from-[#EEF3FF] to-white">
+    <div className="text-center py-10 px-2  bg-gradient-to-b from-[#EEF3FF] to-white">
       <div className="text-center text-3xl text-bold p-4 font-kalamehregular">
         <h1>مشتریان ما چه میگویند</h1>
       </div>
@@ -19,7 +19,7 @@ const Costumer = (orops) => {
           className="mySwiper font-kalamehthin text-lg"
         >
           <SwiperSlide>
-            <p className="px-14 py-8">
+            <p className="px-20 py-8">
               لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
               استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله
               در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی
@@ -35,7 +35,7 @@ const Costumer = (orops) => {
           </SwiperSlide>
           <SwiperSlide>
             {" "}
-            <p className="px-16 py-8">
+            <p className="px-20 py-8">
               لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
               استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله
               در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی
@@ -50,7 +50,7 @@ const Costumer = (orops) => {
             <h3>حامد میلادی</h3>
           </SwiperSlide>
           <SwiperSlide>
-            <p className="px-16 py-8">
+            <p className="px-20 py-8">
               لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
               استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله
               در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی
