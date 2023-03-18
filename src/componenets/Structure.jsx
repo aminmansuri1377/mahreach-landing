@@ -8,10 +8,10 @@ const Structure = (props) => {
   return (
     <div className="bg-Vector6 md:bg-Vector2 bg-cover bg-no-repeat pt-8 pb-28 text-center justify-center">
       <div className="">
-        <div className="px-8 py-3 md:p-0 pl-10">
+        <div className="px-8 py-3 md:p-0 ls:pl-10 xs:pl-14">
           <A />
         </div>
-        <div className="px-8 py-3 md:p-0 pl-10">
+        <div className="px-8 py-3 md:p-0 ls:pl-10 xs:pl-14">
           <B />
         </div>
       </div>
@@ -24,10 +24,10 @@ const Structure = (props) => {
 
       <div>
         <div className="">
-          <div className="px-8 py-3 md:p-0 pl-10">
+          <div className="px-8 py-3 md:p-0 ls:pl-10 xs:pl-14">
             <C />
           </div>
-          <div className="px-8 py-3 md:p-0 pl-10">
+          <div className="px-8 py-3 md:p-0 ls:pl-10 xs:pl-14">
             <D />
           </div>
         </div>

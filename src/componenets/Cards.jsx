@@ -63,7 +63,7 @@ const Cards = (props) => {
       </div>
       <div className="max-w-[1240px] mx-auto grid md:grid-cols-3 gap-8">
         <div className="bg-white w-full flex flex-col p-4 my-4 rounded-lg hover:scale-105 duration-300">
-          <div className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px]">
+          <div className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px] xs:p-0">
             {visible && (
               <Lottie options={defaultOptions3} height={150} width={150} />
             )}

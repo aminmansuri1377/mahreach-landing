@@ -5,7 +5,7 @@ const Faq = (props) => {
   return (
     <div>
       <div className="grid lg:grid-cols-2">
-        <div className="lg:py-16 px-8 py-5 md:px-20">
+        <div className="lg:py-16 ls:px-8 xs:px-12 py-5 md:px-20">
           <div className=" relative w-[300px] md:w-[600px] overflow-hidden">
             <input
               type="checkbox"
@@ -31,7 +31,7 @@ const Faq = (props) => {
             </div>
           </div>
         </div>
-        <div className="lg:py-16 px-8 py-5 md:px-20">
+        <div className="lg:py-16 ls:px-8 xs:px-12 py-5 md:px-20">
           <div className=" relative w-[300px] md:w-[600px] overflow-hidden">
             <input
               type="checkbox"
@@ -59,7 +59,7 @@ const Faq = (props) => {
         </div>
       </div>
       <div className="grid lg:grid-cols-2">
-        <div className="md:py-16 px-8 py-5 md:mt-[-75px] md:px-20">
+        <div className="md:py-16 ls:px-8 xs:px-12 py-5 md:mt-[-75px] md:px-20">
           <div className=" relative w-[300px] md:w-[600px] overflow-hidden">
             <input
               type="checkbox"
@@ -85,7 +85,7 @@ const Faq = (props) => {
             </div>
           </div>
         </div>
-        <div className="lg:py-16 py-5 px-8 md:mt-[-75px] md:px-20">
+        <div className="lg:py-16 py-5 ls:px-8 xs:px-auto md:mt-[-75px] md:px-20">
           <div className=" relative w-[300px] md:w-[600px] overflow-hidden">
             <input
               type="checkbox"

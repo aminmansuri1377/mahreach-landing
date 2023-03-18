@@ -19,16 +19,6 @@ const Hero = (props) => {
     <div className="text-black text-sm text- grid md:grid-cols-2">
       <div className=" mt-20">
         <Lottie options={defaultOptions} isClickToPauseDisabled />
-        {/* <ReactPlayer url={Header} loop={true} playing={true} /> */}
-
-        {/* <video
-          preload="auto"
-          loop={true}
-          autoPlay={true}
-          className="figure-img img-fluid rounded img-thumbnail"
-        >
-          <source src={Header} type="video/webm"></source>
-        </video> */}
       </div>
       <div className=" justify-center m-auto text-center ">
         <h1 className="text-black text-2xl lg:text-[38px] font-kalamehbold">
@@ -41,12 +31,14 @@ const Hero = (props) => {
           لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با
           استفاده از طراحان گرافیک است
         </p>
-        <button
-          className="lg:w-[350px] w-[300px] mx-auto border-2 border-[#2B2845] rounded-full py-4 justify-center text-xl lg:text-2xl
+        <a href="https://magreach.batriders.com">
+          <button
+            className="lg:w-[350px] w-[300px] mx-auto border-2 border-[#2B2845] rounded-full py-4 justify-center text-xl lg:text-2xl
         hover:bg-[#2B2845] hover:text-white hover:inner-border-2 inner-border-white duration-500 font-kalamehbold "
-        >
-          ورود به اپلیکیشن
-        </button>
+          >
+            ورود به اپلیکیشن
+          </button>
+        </a>
       </div>
     </div>
   );
