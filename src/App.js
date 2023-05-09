@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import Navbar from "./componenets/Navbar";
 import Hero from "./componenets/Hero";
 import About from "./componenets/About";
@@ -8,21 +8,37 @@ import Costumer from "./componenets/Costumer";
 import Faq from "./componenets/Faq";
 import Footer from "./componenets/Footer";
 
-
-
 function App() {
+  const searchParams = new URLSearchParams(document.location.search);
+  const accountId = searchParams.get("accountId");
 
+  const [data, setData] = useState(null);
+
+  useEffect(() => {
+    fetchData();
+  }, []);
+
+  const fetchData = async () => {
+    try {
+      const response = await fetch(
+        `${process.env.REACT_APP_API_URL}/${accountId}`
+      ); // Replace with your API endpoint
+      const jsonData = await response.json();
+      jsonData && jsonData.status && setData(jsonData.data);
+    } catch (error) {
+      console.error("Error fetching data:", error);
+    }
+  };
   return (
-    <div id='root'>
+    <div id="root">
       <Navbar />
-      <Hero />
+      <Hero data={data} accountId={accountId} />
       <About />
       <Structure />
       <Cards />
       <Costumer />
       <Faq />
       <Footer />
-      
     </div>
   );
 }
