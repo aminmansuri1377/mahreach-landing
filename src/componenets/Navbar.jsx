@@ -4,9 +4,9 @@ import vector from "../img/Vector.png";
 
 const Navbar = () => {
   let Links = [
-    { name: "وبلاگ", link: "https://magreach.batriders.com" },
-    { name: "تماس با ما", link: "https://magreach.batriders.com" },
-    { name: "درباره ما", link: "https://magreach.batriders.com" },
+    { name: "وبلاگ", link: "https://magreach.ir" },
+    { name: "تماس با ما", link: "https://magreach.ir" },
+    { name: "درباره ما", link: "https://magreach.ir" },
   ];
   let [open, setOpen] = useState(false);
   return (
@@ -41,7 +41,7 @@ const Navbar = () => {
                 </a>
               </li>
             ))}
-            <a href="https://magreach.batriders.com">
+            <a href="https://magreach.ir">
               <button className=" text-xl bg-white font-kalamehregular text-gray-800 hover:text-gray-400 duration-500 py-2 px-6 rounded-xl md:ml-8 ">
                 ثبت نام | ورود
               </button>
