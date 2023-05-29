@@ -23,10 +23,10 @@ const Footer = (props) => {
         <img className="p-4 m-auto" src={Vector4} alt="/" />
       </div>
       <div className=" w-3/4 mx-auto px-10 h-[0.3px] bg-[#FFFFFF]"></div>
-      <h1 className=" text-[#FFFFFF] text-lg font-kalamehregular text-center lg:text-end mx-5 md:mx-20 my-5">
+      <h1 className=" text-[#FFFFFF] text-lg font-kalamehregular text-center lg:text-end mx-5 md:mx-28 my-5">
         درباره ما
       </h1>
-      <p className=" text-[#FFFFFF] text-lg font-kalamehthin text-center lg:text-end mx-5 md:mx-20">
+      <p className=" text-[#FFFFFF] text-lg font-kalamehthin text-center lg:text-end mx-5 md:mx-32">
         پلتفرم آنلاین مگ ریچ با عنوان مدیریت کمپین های تبلیغاتی برای
         اینفلوئنسرها، فعالیت می کند. با ارائه خدمات مدیریت کمپین تبلیغاتی، به
         شما کمک می کنیم تا بهترین نتیجه را در بازاریابی و فروش خود داشته باشید.

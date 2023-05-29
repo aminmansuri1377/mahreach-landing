@@ -1,8 +1,9 @@
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import magreach1 from "../../img/magreach1.json";
 import Lottie from "react-lottie";
 import image01 from "../../img/image01.webm";
 import ReactPlayer from "react-player";
+import { DefaultPlayer as Video } from "react-html5video";
 
 const A = () => {
   const defaultOptions = {
@@ -13,6 +14,7 @@ const A = () => {
       preserveAspectRatio: "xMidYMid slice",
     },
   };
+
   return (
     <div
       className="bg-gradient-to-tl from-[#2C2745] via-[#2C2745] to-[#494173] text-white rounded-[75px]
@@ -21,13 +23,17 @@ const A = () => {
       <div className="">
         {/* <Lottie options={defaultOptions} isClickToPauseDisabled /> */}
         <div>
-          <ReactPlayer
+          <Video autoPlay loop controls={false} muted playsinline>
+            <source src={image01} type="video/webm" />
+          </Video>
+          {/* <ReactPlayer
             url={image01}
+            controls={true}
             playing={true}
             loop={true}
             height={300}
             width={300}
-          />
+          /> */}
         </div>
         {/* <video preload="auto" loop={true} autoPlay={true}>
           <source src={image01} type="video/webm"></source>

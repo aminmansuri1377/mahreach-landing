@@ -6,26 +6,88 @@ import chatgpticon from "../img/chatgpticon.json";
 import Lottie from "react-lottie";
 
 const Cards = (props) => {
-  const [visible, setVisible] = useState(false);
-  const targetRef = useRef(null);
-  const callbackFunction = (entries) => {
+  const [visible1, setVisible1] = useState(false);
+  const targetRef1 = useRef(null);
+  const callbackFunction1 = (entries) => {
     const [entry] = entries;
-    setVisible(entry.isIntersecting);
+    setVisible1(entry.isIntersecting);
   };
-  const options = useMemo(() => {
+  const options1 = useMemo(() => {
     return {
       root: null,
       threshold: 0.5,
     };
   }, []);
   useEffect(() => {
-    const observer = new IntersectionObserver(callbackFunction, options);
-    const currentTarget = targetRef.current;
-    if (currentTarget) observer.observe(currentTarget);
+    const observer = new IntersectionObserver(callbackFunction1, options1);
+    const currentTarget1 = targetRef1.current;
+    if (currentTarget1) observer.observe(currentTarget1);
     return () => {
-      if (currentTarget) observer.unobserve(currentTarget);
+      if (currentTarget1) observer.unobserve(currentTarget1);
     };
-  }, [targetRef, options]);
+  }, [targetRef1, options1]);
+
+  const [visible2, setVisible2] = useState(false);
+  const targetRef2 = useRef(null);
+  const callbackFunction2 = (entries) => {
+    const [entry] = entries;
+    setVisible2(entry.isIntersecting);
+  };
+  const options2 = useMemo(() => {
+    return {
+      root: null,
+      threshold: 0.5,
+    };
+  }, []);
+  useEffect(() => {
+    const observer2 = new IntersectionObserver(callbackFunction2, options2);
+    const currentTarget2 = targetRef2.current;
+    if (currentTarget2) observer2.observe(currentTarget2);
+    return () => {
+      if (currentTarget2) observer2.unobserve(currentTarget2);
+    };
+  }, [targetRef2, options2]);
+  const [visible3, setVisible3] = useState(false);
+  const targetRef3 = useRef(null);
+  const callbackFunction3 = (entries) => {
+    const [entry] = entries;
+    setVisible3(entry.isIntersecting);
+  };
+  const options3 = useMemo(() => {
+    return {
+      root: null,
+      threshold: 0.5,
+    };
+  }, []);
+  useEffect(() => {
+    const observer3 = new IntersectionObserver(callbackFunction3, options3);
+    const currentTarget3 = targetRef2.current;
+    if (currentTarget3) observer3.observe(currentTarget3);
+    return () => {
+      if (currentTarget3) observer3.unobserve(currentTarget3);
+    };
+  }, [targetRef3, options3]);
+
+  const [visible4, setVisible4] = useState(false);
+  const targetRef4 = useRef(null);
+  const callbackFunction4 = (entries) => {
+    const [entry] = entries;
+    setVisible4(entry.isIntersecting);
+  };
+  const options4 = useMemo(() => {
+    return {
+      root: null,
+      threshold: 0.5,
+    };
+  }, []);
+  useEffect(() => {
+    const observer4 = new IntersectionObserver(callbackFunction4, options4);
+    const currentTarget4 = targetRef4.current;
+    if (currentTarget4) observer4.observe(currentTarget4);
+    return () => {
+      if (currentTarget4) observer4.unobserve(currentTarget4);
+    };
+  }, [targetRef4, options4]);
 
   const defaultOptions1 = {
     loop: false,
@@ -65,7 +127,7 @@ const Cards = (props) => {
   };
 
   return (
-    <div className=" w-full py-[3rem] px-4 bg-white" ref={targetRef}>
+    <div className=" w-full py-[3rem] px-4 bg-white">
       <div>
         <h1 className="text-center text-3xl text-bold p-8 font-kalamehblack">
           چرا مگریچ؟
@@ -73,8 +135,11 @@ const Cards = (props) => {
       </div>
       <div className="max-w-[1240px] mx-auto grid md:grid-cols-4 gap-5">
         <div className="bg-white w-full flex flex-col p-4 my-4 rounded-lg hover:scale-105 duration-300">
-          <div className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px] xs:p-0">
-            {visible && (
+          <div
+            className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px] xs:p-0"
+            ref={targetRef1}
+          >
+            {visible1 && (
               <Lottie options={defaultOptions3} height={150} width={150} />
             )}
           </div>
@@ -89,8 +154,11 @@ const Cards = (props) => {
           </p>
         </div>
         <div className="bg-white w-full flex flex-col p-4 my-4 rounded-lg hover:scale-105 duration-300 ">
-          <div className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px]">
-            {visible && (
+          <div
+            className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px]"
+            ref={targetRef2}
+          >
+            {visible2 && (
               <Lottie options={defaultOptions2} height={150} width={150} />
             )}
           </div>
@@ -103,8 +171,11 @@ const Cards = (props) => {
           </p>
         </div>
         <div className="bg-white w-full flex flex-col p-4 my-4 rounded-lg hover:scale-105 duration-300">
-          <div className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px] xs:p-0">
-            {visible && (
+          <div
+            className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px] xs:p-0"
+            ref={targetRef3}
+          >
+            {visible2 && (
               <Lottie options={defaultOptions4} height={150} width={150} />
             )}
           </div>
@@ -119,8 +190,11 @@ const Cards = (props) => {
           </p>
         </div>
         <div className="bg-white w-full flex flex-col p-4 my-4 rounded-lg hover:scale-105 duration-300">
-          <div className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px]">
-            {visible && (
+          <div
+            className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px]"
+            ref={targetRef4}
+          >
+            {visible4 && (
               <Lottie options={defaultOptions1} height={150} width={150} />
             )}
           </div>

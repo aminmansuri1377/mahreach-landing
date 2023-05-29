@@ -3,6 +3,7 @@ import magreach4 from "../../img/magreach4.json";
 import Lottie from "react-lottie";
 import image04 from "../../img/image04.webm";
 import ReactPlayer from "react-player";
+import { DefaultPlayer as Video } from "react-html5video";
 
 const C = () => {
   const defaultOptions = {
@@ -21,13 +22,16 @@ const C = () => {
     >
       <div>
         {/* <Lottie options={defaultOptions} isClickToPauseDisabled /> */}
-        <ReactPlayer
+        <Video autoPlay loop controls={false} muted playsinline>
+          <source src={image04} type="video/webm" />
+        </Video>
+        {/* <ReactPlayer
           url={image04}
           playing={true}
           loop={true}
           height={300}
           width={300}
-        />
+        /> */}
 
         {/* <video preload="auto" loop={true} autoPlay={true}>
           <source src={image04} type="video/webm"></source>
