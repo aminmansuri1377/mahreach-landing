@@ -34,9 +34,9 @@ const Footer = (props) => {
         کمک مطرح ترین اینفلوئنسرها در بازار است
       </p>
       <div className=" flex py-10 justify-between lg:mx-44 mx-10 ">
-        <img src={telee} alt="/" />
-        <img src={phonn} alt="/" />
-        <img src={maill} alt="/" />
+        <img className=" scale-50" src={telee} alt="/" />
+        <img className=" scale-50" src={phonn} alt="/" />
+        <img className=" scale-50" src={maill} alt="/" />
       </div>
       <h1 className="text-[#FFFFFF] text-sm py-10 font-kalamehthin text-center">
         © 1402 - تمامی حقوق برای مگ ریچ محفوظ است
