@@ -61,7 +61,7 @@ const Cards = (props) => {
           چرا مگریچ؟
         </h1>
       </div>
-      <div className="max-w-[1240px] mx-auto grid md:grid-cols-3 gap-8">
+      <div className="max-w-[1240px] mx-auto grid md:grid-cols-4 gap-5">
         <div className="bg-white w-full flex flex-col p-4 my-4 rounded-lg hover:scale-105 duration-300">
           <div className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px] xs:p-0">
             {visible && (
@@ -73,9 +73,9 @@ const Cards = (props) => {
             برنامه ریزی
           </h1>
           <p className="text-center font-kalamehregular">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-            استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله در
-            ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی
+            با استفاده از تقویم محتوی، می‌توانید کمپین‌های خود را به بهترین شکل
+            ممکن برنامه‌ریزی کرده و از بهترین زمان ممکن برای اجرای آن‌ها استفاده
+            کنید
           </p>
         </div>
         <div className="bg-white w-full flex flex-col p-4 my-4 rounded-lg hover:scale-105 duration-300 ">
@@ -88,9 +88,24 @@ const Cards = (props) => {
             صرفه جویی در زمان
           </h1>
           <p className="text-center font-kalamehregular">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-            استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله در
-            ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی
+            با استفاده از پلتفرم ما، می‌توانید بدون ایجاد تأخیر و با صرف کمترین
+            زمان ممکن کمپین تبلیغاتی خود را، راه اندازی کنید
+          </p>
+        </div>
+        <div className="bg-white w-full flex flex-col p-4 my-4 rounded-lg hover:scale-105 duration-300">
+          <div className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px] xs:p-0">
+            {visible && (
+              <Lottie options={defaultOptions3} height={150} width={150} />
+            )}
+          </div>
+
+          <h1 className="text-2xl font-bold text-center py-8 font-kalamehbold">
+            قابلیت هوش مصنوعی{" "}
+          </h1>
+          <p className="text-center font-kalamehregular">
+            دسترسی آسان و سریع و تعامل با ربات Chat Gpt در تمام جنبه های مدیریت
+            کمپین ها به شما کمک میکند و هیچ یک از سوالات شما را بی پاسخ نخواهد
+            گذاشت.
           </p>
         </div>
         <div className="bg-white w-full flex flex-col p-4 my-4 rounded-lg hover:scale-105 duration-300">
@@ -104,9 +119,8 @@ const Cards = (props) => {
             امنیت بالا
           </h1>
           <p className="text-center font-kalamehregular">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-            استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله در
-            ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی
+            ما برای حفظ اطلاعات شما از تکنولوژی امنیتی پیشرفته استفاده می‌کنیم
+            تا هرگونه دسترسی غیرمجاز به اطلاعات شما جلوگیری شود
           </p>
         </div>
       </div>

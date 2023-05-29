@@ -1,6 +1,9 @@
 import React from "react";
 import Vector3 from "../img/Vector3.png";
 import Vector4 from "../img/Vector4.png";
+import phonn from "../img/phonn.png";
+import maill from "../img/maill.png";
+import telee from "../img/telee.png";
 import { FaGlobe, FaInstagram, FaTelegram } from "react-icons/fa";
 import { ImLocation } from "react-icons/im";
 import { BsFillTelephoneFill } from "react-icons/bs";
@@ -19,7 +22,26 @@ const Footer = (props) => {
         <img className="p-4 m-auto" src={Vector3} alt="/" />
         <img className="p-4 m-auto" src={Vector4} alt="/" />
       </div>
-      <div className="md:flex text-center gap-2 items-center justify-center p-2 text-white">
+      <div className=" w-3/4 mx-auto px-10 h-[0.3px] bg-[#FFFFFF]"></div>
+      <h1 className=" text-[#FFFFFF] text-lg font-kalamehregular text-center lg:text-end mx-5 md:mx-20 my-5">
+        درباره ما
+      </h1>
+      <p className=" text-[#FFFFFF] text-lg font-kalamehthin text-center lg:text-end mx-5 md:mx-20">
+        پلتفرم آنلاین مگ ریچ با عنوان مدیریت کمپین های تبلیغاتی برای
+        اینفلوئنسرها، فعالیت می کند. با ارائه خدمات مدیریت کمپین تبلیغاتی، به
+        شما کمک می کنیم تا بهترین نتیجه را در بازاریابی و فروش خود داشته باشید.
+        هدف ما از ارائه این خدمات، بهبود نتایج تبلیغاتی شرکت‌ها و کسب و کارها به
+        کمک مطرح ترین اینفلوئنسرها در بازار است
+      </p>
+      <div className=" flex py-10 justify-between lg:mx-44 mx-10 ">
+        <img src={telee} alt="/" />
+        <img src={phonn} alt="/" />
+        <img src={maill} alt="/" />
+      </div>
+      <h1 className="text-[#FFFFFF] text-sm py-10 font-kalamehthin text-center">
+        © 1402 - تمامی حقوق برای مگ ریچ محفوظ است
+      </h1>
+      {/* <div className="md:flex text-center gap-2 items-center justify-center p-2 text-white">
         <div className="flex text-center gap-2 items-center justify-center p-2 font-kalamehregular">
           <h1>میدان هروی، خیابان موسوی، کوچه فرید</h1>
           <ImLocation size={20} />
@@ -49,7 +71,7 @@ const Footer = (props) => {
             </a>
           </li>
         ))}
-      </div>
+      </div> */}
     </div>
   );
 };

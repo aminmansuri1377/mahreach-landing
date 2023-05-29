@@ -1,0 +1,47 @@
+import React from "react";
+import chatgpt from "../img/chatgpt.png";
+
+function ChatGpt() {
+  return (
+    <div>
+      <div className=" grid md:grid-cols-2">
+        <div className="md:col-start-2 mt-10 lg:mt-0">
+          <img src={chatgpt} alt="/" />
+        </div>
+        <div className=" mx-5 lg:mx-20 mt-10 lg:mt-[-350px] md:mt-[-250px] md:col-start-1">
+          <div className="">
+            <p className=" text-[#2B2845] text-2xl lg:text-5xl font-kalamehbold lg:text-end text-center">
+              کمپین بگیر و برای تولید محتوا بصورت رایگان از
+            </p>
+            <div className=" lg:mt-[-50px] lg:mr-16 text-center">
+              <span className="text-[#2B2845] text-2xl lg:text-5xl font-kalamehbold">
+                استفاده کن
+              </span>
+              <span className=" lg:text-6xl text-[#2B2845] text-2xl mx-2 font-kalamehbold">
+                Chat GPT 4
+              </span>
+            </div>
+          </div>
+          <p className="lg:text-end  text-center py-5 ">
+            در وب اپلیکیشن مگ ریچ بدون نیاز به نصب هیچ برنامه مجزایی به صورت
+            رایگان و در کمترین زمان به Chat Gpt دسترسی دارید. شما میتونید برای
+            تولید محتوا، برنامه‌ریزی و تعیین استراتژی، تحلیل کمپین‌ها، هدفگذاری
+            کمپین و... از تمام قابلیت های ChatGpt4 استفاده کنید
+          </p>
+        </div>
+      </div>
+      <div className=" text-center">
+        <a href="https://magreach.ir">
+          <button
+            className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-4 text-xl lg:text-2xl px-24
+          hover:bg-[#2B2845] hover:text-white hover:inner-border-2 inner-border-white duration-500 font-kalamehbold "
+          >
+            ورود به وب اپلیکیشن{" "}
+          </button>
+        </a>
+      </div>
+    </div>
+  );
+}
+
+export default ChatGpt;
