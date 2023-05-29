@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, useMemo } from "react";
 import Icon1 from "../img/Icon1.json";
 import Icon2 from "../img/Icon2.json";
 import Icon3 from "../img/Icon3.json";
+import chatgpticon from "../img/chatgpticon.json";
 import Lottie from "react-lottie";
 
 const Cards = (props) => {
@@ -53,6 +54,15 @@ const Cards = (props) => {
       preserveAspectRatio: "3",
     },
   };
+  const defaultOptions4 = {
+    loop: false,
+    autoplay: true,
+    animationData: chatgpticon,
+
+    rendererSettings: {
+      preserveAspectRatio: "4",
+    },
+  };
 
   return (
     <div className=" w-full py-[3rem] px-4 bg-white" ref={targetRef}>
@@ -95,7 +105,7 @@ const Cards = (props) => {
         <div className="bg-white w-full flex flex-col p-4 my-4 rounded-lg hover:scale-105 duration-300">
           <div className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px] xs:p-0">
             {visible && (
-              <Lottie options={defaultOptions3} height={150} width={150} />
+              <Lottie options={defaultOptions4} height={150} width={150} />
             )}
           </div>
 
