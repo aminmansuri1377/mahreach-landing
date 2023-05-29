@@ -12,7 +12,7 @@ const Faq = (props) => {
               className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10  "
             />
             <div className="bg-white border-[1px] border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center ">
-              <h1 className=" font-kalamehbold mx-auto text-[15px] lg:text-lg px-2">
+              <h1 className=" font-kalamehbold mx-auto text-[14px] md:text-base lg:text-lg px-2">
                 لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
               </h1>
             </div>
@@ -38,7 +38,7 @@ const Faq = (props) => {
               className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10 "
             />
             <div className="bg-white border-[1px] border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center">
-              <h1 className=" font-kalamehbold mx-auto text-[15px] lg:text-lg">
+              <h1 className=" font-kalamehbold mx-auto text-[14px] md:text-base lg:text-lg">
                 لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
               </h1>
             </div>
@@ -66,7 +66,7 @@ const Faq = (props) => {
               className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10 "
             />
             <div className="bg-white border-[1px] border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center">
-              <h1 className=" font-kalamehbold mx-auto text-[15px] lg:text-lg">
+              <h1 className=" font-kalamehbold mx-auto text-[14px] md:text-base lg:text-lg">
                 لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
               </h1>
             </div>
@@ -92,7 +92,7 @@ const Faq = (props) => {
               className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10 "
             />
             <div className="bg-white border-[1px] border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center">
-              <h1 className=" font-kalamehbold mx-auto text-[15px] lg:text-lg">
+              <h1 className=" font-kalamehbold mx-auto text-[14px] md:text-base lg:text-lg">
                 لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
               </h1>
             </div>
