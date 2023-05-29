@@ -8,6 +8,7 @@ import Costumer from "./componenets/Costumer";
 import Faq from "./componenets/Faq";
 import Footer from "./componenets/Footer";
 import ChatGpt from "./componenets/ChatGpt";
+import NewNavBar from "./componenets/NewNavBar";
 
 function App() {
   const searchParams = new URLSearchParams(document.location.search);
@@ -32,7 +33,8 @@ function App() {
   };
   return (
     <div id="root">
-      <Navbar />
+      {/* <Navbar /> */}
+      <NewNavBar />
       <Hero data={data} accountId={accountId} />
       <ChatGpt />
       {/* <About /> */}
