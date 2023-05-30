@@ -1,10 +1,11 @@
 import React, { useEffect, useRef, useState } from "react";
-import magreach1 from "../../img/magreach1.json";
+import magreach1 from "../../img/magreach-image1.json";
 import Lottie from "react-lottie";
 import image011 from "../../img/image011.mp4";
-import image01 from "../../img/image01.webm";
+// import image01 from "../../img/image01.webm";
 import ReactPlayer from "react-player";
 import { DefaultPlayer as Video } from "react-html5video";
+import "@dotlottie/player-component";
 
 const A = () => {
   const defaultOptions = {
@@ -22,12 +23,19 @@ const A = () => {
         shadow-lg text-center md:absolute lg:right-80 py-5 lg:mt-[-60px] right-0 mt-[-50px] justify-center md:px-8 w-3/4 lg:w-1/4 mx-auto lg:mx-0 md:w-2/5 md:mx-5"
     >
       <div className="">
-        {/* <Lottie options={defaultOptions} isClickToPauseDisabled /> */}
+        <div className=" py-6">
+          <Lottie
+            options={defaultOptions}
+            isClickToPauseDisabled
+            height={200}
+            width={300}
+          />
+        </div>
         <div>
           {/* <Video autoPlay loop controls={false} muted playsinline>
             <source src={image01} type="video/webm" />
           </Video> */}
-          <ReactPlayer
+          {/* <ReactPlayer
             url={image01}
             controls={false}
             playing={true}
@@ -35,7 +43,7 @@ const A = () => {
             loop={true}
             height={300}
             width={300}
-          />
+          /> */}
         </div>
         {/* <video preload="auto" loop={true} autoPlay={true}>
           <source src={image01} type="video/webm"></source>

@@ -1,12 +1,9 @@
 import React from "react";
-import magreach1 from "../../img/magreach1.json";
-import magreach2 from "../../img/magreach2.json";
+import magreach2 from "../../img/magreach-image2.json";
 import image022 from "../../img/image022.mp4";
-import image02 from "../../img/image02.webm";
-import imagea2 from "../../img/4.apng";
+// import image02 from "../../img/image02.webm";
 import ReactPlayer from "react-player";
 import { DefaultPlayer as Video } from "react-html5video";
-import ApngComponent from "react-apng";
 
 import Lottie from "react-lottie";
 import { Autoplay } from "swiper";
@@ -30,7 +27,6 @@ const B = () => {
         {/* <Video autoPlay loop controls={false} muted playsinline>
           <source src={image02} type="video/webm" />
         </Video> */}
-        <ApngComponent src={imagea2} Autoplay={true} autoPlayLoop />
         {/* <ReactPlayer
           url={imagea2}
           playing={true}
@@ -40,7 +36,12 @@ const B = () => {
           width={300}
         /> */}
 
-        {/* <Lottie options={defaultOptions} isClickToPauseDisabled /> */}
+        <Lottie
+          options={defaultOptions}
+          isClickToPauseDisabled
+          height={250}
+          width={250}
+        />
         {/* <video preload="auto" loop={true} autoPlay={true}>
           <source src={image02} type="video/webm"></source>
         </video> */}
