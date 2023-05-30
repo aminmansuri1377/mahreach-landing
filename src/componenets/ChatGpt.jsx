@@ -10,17 +10,22 @@ function ChatGpt() {
         </div>
         <div className=" mx-5 lg:mx-20 mt-10 lg:mt-[-350px] md:mt-[-250px] md:col-start-1">
           <div className="">
-            <p className=" text-[#2B2845] text-2xl lg:text-5xl font-kalamehbold lg:text-end text-center">
+            <p className=" text-[#2B2845] text-2xl lg:text-4xl font-kalamehbold lg:text-end text-center rtl-grid">
+              کمپین بگیر و برای تولید محتوا بصورت رایگان از
+              <br />
+              استفاده کن Chat GPT 4
+            </p>
+            {/* <p className=" text-[#2B2845] text-2xl lg:text-5xl font-kalamehbold lg:text-end text-center">
               کمپین بگیر و برای تولید محتوا بصورت رایگان از
             </p>
-            <div className=" lg:mt-[-50px] lg:mr-16 text-center">
+            <div className=" lg:mt-[-50px] text-center">
               <span className="text-[#2B2845] text-2xl lg:text-5xl font-kalamehbold">
                 استفاده کن
               </span>
               <span className=" lg:text-6xl text-[#2B2845] text-2xl mx-2 font-kalamehbold">
                 Chat GPT 4
               </span>
-            </div>
+            </div> */}
           </div>
           <p className="lg:text-end  text-center py-5 ">
             در وب اپلیکیشن مگ ریچ بدون نیاز به نصب هیچ برنامه مجزایی به صورت
