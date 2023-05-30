@@ -32,7 +32,7 @@ const Hero = ({ data, accountId }) => {
       <div className=" justify-center m-auto text-center ">
         {data && (
           <img
-            src={data.avatar ? data.avatar : sampleAvatar}
+            src={data.avatar ? data.avatar.value : sampleAvatar}
             alt="avatar"
             width={80}
             className="mx-auto"
