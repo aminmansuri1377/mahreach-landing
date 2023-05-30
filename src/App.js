@@ -9,6 +9,7 @@ import Faq from "./componenets/Faq";
 import Footer from "./componenets/Footer";
 import ChatGpt from "./componenets/ChatGpt";
 import NewNavBar from "./componenets/NewNavBar";
+import VideoCom from "./componenets/VideoCom";
 
 function App() {
   const searchParams = new URLSearchParams(document.location.search);
@@ -36,6 +37,7 @@ function App() {
       {/* <Navbar /> */}
       <NewNavBar />
       <Hero data={data} accountId={accountId} />
+      {/* <VideoCom /> */}
       <ChatGpt />
       {/* <About /> */}
       <Structure />
