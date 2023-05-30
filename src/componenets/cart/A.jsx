@@ -23,17 +23,18 @@ const A = () => {
       <div className="">
         {/* <Lottie options={defaultOptions} isClickToPauseDisabled /> */}
         <div>
-          <Video autoPlay loop controls={false} muted playsinline>
+          {/* <Video autoPlay loop controls={false} muted playsinline>
             <source src={image01} type="video/webm" />
-          </Video>
-          {/* <ReactPlayer
+          </Video> */}
+          <ReactPlayer
             url={image01}
-            controls={true}
+            controls={false}
             playing={true}
+            muted={true}
             loop={true}
             height={300}
             width={300}
-          /> */}
+          />
         </div>
         {/* <video preload="auto" loop={true} autoPlay={true}>
           <source src={image01} type="video/webm"></source>

@@ -23,16 +23,17 @@ const B = () => {
     text-center lg:ml-80 lg:mt-[60px] "
     >
       <div>
-        <Video autoPlay loop controls={false} muted playsinline>
+        {/* <Video autoPlay loop controls={false} muted playsinline>
           <source src={image02} type="video/webm" />
-        </Video>
-        {/* <ReactPlayer
+        </Video> */}
+        <ReactPlayer
           url={image02}
           playing={true}
+          muted={true}
           loop={true}
           height={300}
           width={300}
-        /> */}
+        />
 
         {/* <Lottie options={defaultOptions} isClickToPauseDisabled /> */}
         {/* <video preload="auto" loop={true} autoPlay={true}>
