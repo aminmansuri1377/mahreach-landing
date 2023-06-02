@@ -37,7 +37,7 @@ function App() {
       {/* <Navbar /> */}
       <NewNavBar />
       <Hero data={data} accountId={accountId} />
-      {/* <VideoCom /> */}
+      <VideoCom />
       <ChatGpt />
       {/* <About /> */}
       <Structure />

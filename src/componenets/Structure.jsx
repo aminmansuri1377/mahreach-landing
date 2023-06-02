@@ -6,9 +6,9 @@ import D from "./cart/D";
 
 const Structure = (props) => {
   return (
-    <div className="bg-Vector6 md:bg-Vector2 bg-cover bg-no-repeat pt-8 pb-20 text-center justify-center">
+    <div className="bg-Vector6 md:bg-Vector2 bg-cover bg-no-repeat pt-8 pb-20 text-center">
       <div className=" xl:gap-5">
-        <div className=" ls:py-5 xs:py-8 ">
+        <div className=" ls:py-5 xs:py-8">
           <A />
         </div>
         <div className=" ls:py-5 xs:py-8 ">
