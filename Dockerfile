@@ -5,7 +5,7 @@ ENV http_proxy=""
 ENV https_proxy=""
 
 
-RUN npm config set registry "https://registry.npmmirror.com/" \
+RUN npm config set registry "https://npm.iranrepo.ir/" \
  && npm config set strict-ssl false \
   && npm config set progress false \
    && npm install --force
