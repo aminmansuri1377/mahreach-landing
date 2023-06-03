@@ -1,12 +1,7 @@
 import React from "react";
 import magreach2 from "../../img/magreach-image2.json";
-// import image022 from "../../img/image022.mp4";
-// import image02 from "../../img/image02.webm";
-import ReactPlayer from "react-player";
-import { DefaultPlayer as Video } from "react-html5video";
 
 import Lottie from "react-lottie";
-import { Autoplay } from "swiper";
 
 const B = () => {
   const defaultOptions = {

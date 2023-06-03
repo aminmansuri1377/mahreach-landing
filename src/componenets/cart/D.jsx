@@ -1,9 +1,6 @@
 import React from "react";
 import magreach3 from "../../img/magreach-image3.json";
 import Lottie from "react-lottie";
-// import image03 from "../../img/image03.webm";
-import ReactPlayer from "react-player";
-import { DefaultPlayer as Video } from "react-html5video";
 
 const D = () => {
   const defaultOptions = {

@@ -1,11 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import magreach1 from "../../img/magreach-image1.json";
 import Lottie from "react-lottie";
-// import image011 from "../../img/image011.mp4";
-// import image01 from "../../img/image01.webm";
-import ReactPlayer from "react-player";
-import { DefaultPlayer as Video } from "react-html5video";
-import "@dotlottie/player-component";
 
 const A = () => {
   const defaultOptions = {

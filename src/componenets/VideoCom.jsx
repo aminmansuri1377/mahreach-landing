@@ -1,8 +1,6 @@
 import React, { useEffect, useRef } from "react";
 import test from "../img/test13.mp4";
 import ReactPlayer from "react-player";
-import RetPlayer from "react-player";
-import chatgpt from "../img/chatgpt.png";
 
 function VideoCom() {
   return (

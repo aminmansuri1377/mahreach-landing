@@ -1,8 +1,6 @@
 import React from "react";
 import Lottie from "react-lottie";
 import header from "../img/header.json";
-import ReactPlayer from "react-player";
-import { Player, ControlBar } from "video-react";
 import sampleAvatar from "../img/sample-avatar.png";
 
 const Hero = ({ data, accountId }) => {
