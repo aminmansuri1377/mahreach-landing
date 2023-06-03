@@ -11,7 +11,6 @@ const A = () => {
       preserveAspectRatio: "xMidYMid slice",
       optimize: true,
     },
-    segments: [[0, 30]],
   };
 
   return (
