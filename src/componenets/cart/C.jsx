@@ -12,7 +12,9 @@ const C = () => {
     animationData: magreach4,
     rendererSettings: {
       preserveAspectRatio: "xMidYMid slice",
+      optimize: true,
     },
+    segments: [[0, 30]],
   };
   return (
     <div

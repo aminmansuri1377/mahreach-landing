@@ -12,7 +12,9 @@ const Hero = ({ data, accountId }) => {
     animationData: header,
     rendererSettings: {
       preserveAspectRatio: "xMidYMid slice",
+      optimize: true,
     },
+    segments: [[0, 30]],
   };
 
   return (
