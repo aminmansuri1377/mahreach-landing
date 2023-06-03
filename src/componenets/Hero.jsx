@@ -3,7 +3,7 @@ import Lottie from "react-lottie";
 import header from "../img/header.json";
 import sampleAvatar from "../img/sample-avatar.png";
 
-const Hero = ({ data, accountId }) => {
+const Hero = () => {
   const defaultOptions = {
     loop: true,
     autoplay: true,
@@ -18,38 +18,18 @@ const Hero = ({ data, accountId }) => {
   return (
     <div className="text-black text-sm text- grid md:grid-cols-2 mt-24">
       <div>
-        {accountId ? (
-          <div className="hidden md:block">
-            <Lottie options={defaultOptions} isClickToPauseDisabled />
-          </div>
-        ) : (
-          <div>
-            <Lottie options={defaultOptions} isClickToPauseDisabled />{" "}
-          </div>
-        )}
+        <div>
+          <Lottie options={defaultOptions} isClickToPauseDisabled />
+        </div>
       </div>
       <div className=" justify-center m-auto text-center ">
-        {data && (
-          <img
-            src={data.avatar ? data.avatar.value : sampleAvatar}
-            alt="avatar"
-            width={80}
-            className="mx-auto"
-          />
-        )}
         <div className="mt-6">
-          {data ? (
-            <h1 className="text-black text-2xl lg:text-[38px] font-kalamehbold">
-              عزیز به مگریچ خوش آمدی {data.name}
-            </h1>
-          ) : (
-            <h1 className="text-black text-2xl lg:text-[38px] font-kalamehbold">
-              <span className="text-[#2B2845] text-4xl lg:text-[56px] md:p-4 font-kalamehblack">
-                مگ ریچ{" "}
-              </span>
-              | مدیریت کمپین های تبلیغاتی
-            </h1>
-          )}
+          <h1 className="text-black text-2xl lg:text-[38px] font-kalamehbold">
+            <span className="text-[#2B2845] text-4xl lg:text-[56px] md:p-4 font-kalamehblack">
+              مگ ریچ{" "}
+            </span>
+            | مدیریت کمپین های تبلیغاتی
+          </h1>
           <p className="text-center px-6 pb-4 pt-2 font-kalamehregular lg:w-[500px] lg:text-[24px] leading-8">
             ما تجربه‌ای شگفت‌انگیز در مدیریت کمپین های تبلیغاتی برای شما فراهم
             میکنیم

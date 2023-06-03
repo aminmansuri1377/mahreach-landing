@@ -35,8 +35,8 @@ function App() {
   return (
     <div id="root">
       {/* <Navbar /> */}
-      <NewNavBar />
-      <Hero data={data} accountId={accountId} />
+      <NewNavBar data={data} accountId={accountId} />
+      <Hero />
       <VideoCom />
       <ChatGpt />
       {/* <About /> */}

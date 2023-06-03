@@ -30,7 +30,7 @@ function VideoCom() {
             playing={true}
             loop={true}
             height={200}
-            width={280}
+            width={300}
           />
         </div>
       </div>
