@@ -1,6 +1,15 @@
 FROM node:lts-alpine as builder
 COPY . . 
-RUN npm install --force
+
+ENV http_proxy=""
+ENV https_proxy=""
+
+
+RUN npm config set registry "https://npm.iranrepo.ir/" \
+ && npm config set strict-ssl false \
+  && npm config set progress false \
+   && npm install --force
+
 RUN npm run build
 
 FROM nginx:alpine
