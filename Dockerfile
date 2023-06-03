@@ -1,5 +1,10 @@
 FROM node:lts-alpine as builder
 COPY . . 
+
+ENV http_proxy=""
+ENV https_proxy=""
+
+
 RUN npm config set registry "https://registry.npmmirror.com/" \
  && npm config set strict-ssl false \
   && npm config set progress false \
