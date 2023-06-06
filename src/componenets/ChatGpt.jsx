@@ -34,9 +34,9 @@ function ChatGpt() {
     },
   };
   return (
-    <div className=" lg:h-[700px] md:h-[750] h-[850px]">
-      <div ref={targetRef} className="h-[1px]"></div>
+    <div className=" lg:h-[700px] md:h-[750] h-[720px]">
       <div className=" grid md:grid-cols-2 ">
+        {/* <div ref={targetRef} className="mobile-player h-[1px] bg-black"></div> */}
         <div className="md:col-start-2 mt-10 md:mt-24 h-[500px]">
           {visible && (
             <div>
@@ -49,24 +49,26 @@ function ChatGpt() {
             </div>
           )}
         </div>
-        <div className=" mx-5 lg:mx-20 mt-[-150px] lg:mt-[-400px] md:mt-[-450px] md:col-start-1">
-          <div className="">
+        <div className=" mx-5 lg:mx-20 mt-[-200px] lg:mt-[-400px] md:mt-[-450px] md:col-start-1">
+          <div className="" ref={targetRef}>
             <p className=" text-[#2B2845] text-2xl lg:text-4xl font-kalamehbold lg:text-end text-center rtl-grid">
               کمپین بگیر و برای تولید محتوا بصورت رایگان از
               <br />
               استفاده کن Chat GPT 4
             </p>
+            {/* <div ref={targetRef} className="desktop-player h-[1px]"></div> */}
+
             {/* <p className=" text-[#2B2845] text-2xl lg:text-5xl font-kalamehbold lg:text-end text-center">
               کمپین بگیر و برای تولید محتوا بصورت رایگان از
-            </p>
-            <div className=" lg:mt-[-50px] text-center">
+              </p>
+              <div className=" lg:mt-[-50px] text-center">
               <span className="text-[#2B2845] text-2xl lg:text-5xl font-kalamehbold">
                 استفاده کن
-              </span>
-              <span className=" lg:text-6xl text-[#2B2845] text-2xl mx-2 font-kalamehbold">
+                </span>
+                <span className=" lg:text-6xl text-[#2B2845] text-2xl mx-2 font-kalamehbold">
                 Chat GPT 4
-              </span>
-            </div> */}
+                </span>
+              </div> */}
           </div>
           <p className="lg:text-end  text-center py-5 ">
             در وب اپلیکیشن مگ ریچ بدون نیاز به نصب هیچ برنامه مجزایی به صورت
@@ -86,6 +88,7 @@ function ChatGpt() {
           </button>
         </a>
       </div>
+
       <style>
         {`
           @media (max-width: 1024px) {

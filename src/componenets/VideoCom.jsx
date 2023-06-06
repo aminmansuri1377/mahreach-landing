@@ -4,9 +4,9 @@ import ReactPlayer from "react-player";
 
 function VideoCom() {
   return (
-    <div className="bg-[rgb(43,40,69)] w-full my-5 ls:px-3 ts:px-1 xs:px-8 lx:px-1">
-      <div className=" w-4/5 lg:w-3/5 md:w-1/2 md:mx-auto md:py-4 py-6">
-        <div className="desktop-player ">
+    <div className="bg-[rgb(43,40,69)] w-full my-5 mt-10">
+      <div className=" w-4/5 lg:w-3/5 md:w-1/2 md:mx-auto md:py-4 py-6 mx-auto">
+        <div className="desktop-player">
           <ReactPlayer
             url={test}
             controls={true}
@@ -23,14 +23,14 @@ function VideoCom() {
             // }}
           />
         </div>
-        <div className="mobile-player">
+        <div className="mobile-player my-10">
           <ReactPlayer
             url={test}
             controls={true}
             playing={true}
             loop={true}
             height={250}
-            width={350}
+            width="100%"
           />
         </div>
       </div>
