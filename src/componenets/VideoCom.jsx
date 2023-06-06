@@ -4,16 +4,16 @@ import ReactPlayer from "react-player";
 
 function VideoCom() {
   return (
-    <div className="bg-[#2B2845] w-full my-5">
-      <div className=" w-3/4 lg:w-2/5 mx-auto md:py-10 py-12">
-        <div className="desktop-player">
+    <div className="bg-[rgb(43,40,69)] w-full my-5 ls:px-3 ts:px-1 xs:px-8 lx:px-1">
+      <div className=" w-4/5 lg:w-3/5 md:w-1/2 md:mx-auto md:py-4 py-6">
+        <div className="desktop-player ">
           <ReactPlayer
             url={test}
             controls={true}
             playing={true}
             loop={true}
-            height={400}
-            width={650}
+            height={550}
+            width={900}
             // config={{
             //   file: {
             //     attributes: {
@@ -29,8 +29,8 @@ function VideoCom() {
             controls={true}
             playing={true}
             loop={true}
-            height={200}
-            width={300}
+            height={250}
+            width={350}
           />
         </div>
       </div>
@@ -41,8 +41,13 @@ function VideoCom() {
               display: none;
             }
           }
+          @media (max-width: 700px, min-width: 1000px) {
+            .desktop-player {
+              display: none;
+            }
+          }
           
-          @media (min-width: 1025px) {
+          @media (min-width:1025 px) {
             .mobile-player {
               display: none;
             }

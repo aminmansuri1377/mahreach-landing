@@ -1,14 +1,55 @@
-import React from "react";
-import chatgpt from "../img/chatgpt.png";
+import React, { useEffect, useMemo, useRef, useState } from "react";
+import chatgpt from "../img/magreachIconChatGpt.json";
+import Lottie from "react-lottie";
 
 function ChatGpt() {
+  const [visible, setVisible] = useState(false);
+  const targetRef = useRef(null);
+  const callbackFunction1 = (entries) => {
+    const [entry] = entries;
+    setVisible(entry.isIntersecting);
+  };
+  const options = useMemo(() => {
+    return {
+      root: null,
+      threshold: 0.5,
+    };
+  }, []);
+  useEffect(() => {
+    const observer = new IntersectionObserver(callbackFunction1, options);
+    const currentTarget = targetRef.current;
+    if (currentTarget) observer.observe(currentTarget);
+    return () => {
+      if (currentTarget) observer.unobserve(currentTarget);
+    };
+  }, [targetRef, options]);
+  const defaultOptions = {
+    loop: false,
+    autoplay: true,
+
+    animationData: chatgpt,
+
+    rendererSettings: {
+      preserveAspectRatio: "1",
+    },
+  };
   return (
-    <div>
-      <div className=" grid md:grid-cols-2">
-        <div className="md:col-start-2 mt-10 lg:mt-0">
-          <img src={chatgpt} alt="/" />
+    <div className=" lg:h-[700px] md:h-[750] h-[850px]">
+      <div ref={targetRef} className="h-[1px]"></div>
+      <div className=" grid md:grid-cols-2 ">
+        <div className="md:col-start-2 mt-10 md:mt-24 h-[500px]">
+          {visible && (
+            <div>
+              <div className="desktop-player">
+                <Lottie options={defaultOptions} height={400} width={800} />
+              </div>
+              <div className="mobile-player">
+                <Lottie options={defaultOptions} height={300} width={360} />
+              </div>
+            </div>
+          )}
         </div>
-        <div className=" mx-5 lg:mx-20 mt-10 lg:mt-[-350px] md:mt-[-250px] md:col-start-1">
+        <div className=" mx-5 lg:mx-20 mt-[-150px] lg:mt-[-400px] md:mt-[-450px] md:col-start-1">
           <div className="">
             <p className=" text-[#2B2845] text-2xl lg:text-4xl font-kalamehbold lg:text-end text-center rtl-grid">
               کمپین بگیر و برای تولید محتوا بصورت رایگان از
@@ -45,6 +86,21 @@ function ChatGpt() {
           </button>
         </a>
       </div>
+      <style>
+        {`
+          @media (max-width: 1024px) {
+            .desktop-player {
+              display: none;
+            }
+          }
+          
+          @media (min-width: 1025px) {
+            .mobile-player {
+              display: none;
+            }
+          }
+        `}
+      </style>
     </div>
   );
 }

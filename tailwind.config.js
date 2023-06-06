@@ -16,8 +16,9 @@ module.exports = {
       }),
     },
     screens: {
+      lx: { min: "279px", max: "361px" },
+      ls: { min: "362px", max: "378px" },
       xs: { min: "389px", max: "500px" },
-      ls: { min: "279px", max: "378px" },
       md: "768px",
       // => @media (min-width: 768px) { ... }
 
