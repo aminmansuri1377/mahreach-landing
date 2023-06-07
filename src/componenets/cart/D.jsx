@@ -15,7 +15,7 @@ const D = () => {
   return (
     <div
       className="bg-gradient-to-tl from-[#2C2745] via-[#2C2745] to-[#494173] text-white rounded-[75px]
-      md:px-8 w-3/4 lg:w-1/4 mx-auto lg:mx-0 md:w-2/5 md:mx-5 shadow-lg py-5
+      md:px-8 w-3/4 lg:w-1/4 mx-auto lg:mx-0 md:w-2/5 md:mx-5 shadow-lg py-12
         text-center lg:ml-80 md:ml-10 lg:mt-[60px] "
     >
       <div>

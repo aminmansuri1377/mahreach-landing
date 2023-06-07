@@ -159,7 +159,9 @@ const Cards = (props) => {
             ref={targetRef2}
           >
             {visible2 && (
-              <Lottie options={defaultOptions2} height={150} width={150} />
+              <div className="mt-1 ml-1">
+                <Lottie options={defaultOptions2} height={140} width={140} />
+              </div>
             )}
           </div>
           <h1 className="text-2xl font-bold text-center py-8 font-kalamehbold">
@@ -176,7 +178,9 @@ const Cards = (props) => {
             ref={targetRef3}
           >
             {visible2 && (
-              <Lottie options={defaultOptions4} height={150} width={150} />
+              <div className="md:mt-3 mt-5">
+                <Lottie options={defaultOptions4} height={120} width={120} />
+              </div>
             )}
           </div>
 

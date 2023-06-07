@@ -43,8 +43,8 @@ function ChatGpt() {
         >
           {visible && (
             <div>
-              <div className="desktop-player">
-                <Lottie options={defaultOptions} height={400} width={800} />
+              <div className="desktop-player lg:ml-[-100px]">
+                <Lottie options={defaultOptions} height={450} width={900} />
               </div>
               <div className="mobile-player">
                 <Lottie options={defaultOptions} height={300} width={360} />
@@ -52,9 +52,9 @@ function ChatGpt() {
             </div>
           )}
         </div>
-        <div className=" mx-5 lg:mx-20 mt-[-200px] lg:mt-[-400px] md:mt-[-450px] md:col-start-1">
+        <div className=" mx-5 lg:mx-20 mt-[-200px] lg:mt-[-475px] md:mt-[-450px] md:col-start-1">
           <div className="">
-            <p className=" text-[#2B2845] text-2xl lg:text-4xl font-kalamehbold lg:text-end text-center rtl-grid">
+            <p className=" text-[#2B2845] text-2xl lg:text-6xl font-kalamehbold lg:text-end text-center rtl-grid lg:px-10">
               کمپین بگیر و برای تولید محتوا بصورت رایگان از
               <br />
               استفاده کن Chat GPT 4
@@ -73,23 +73,23 @@ function ChatGpt() {
                 </span>
               </div> */}
           </div>
-          <p className="lg:text-end  text-center py-5 ">
+          <p className="lg:text-end  text-center py-5 md:px-10 ">
             در وب اپلیکیشن مگ ریچ بدون نیاز به نصب هیچ برنامه مجزایی به صورت
             رایگان و در کمترین زمان به Chat Gpt دسترسی دارید. شما میتونید برای
             تولید محتوا، برنامه‌ریزی و تعیین استراتژی، تحلیل کمپین‌ها، هدفگذاری
             کمپین و... از تمام قابلیت های ChatGpt4 استفاده کنید
           </p>
-        </div>
-      </div>
-      <div className=" text-center">
-        <a href="https://magreach.ir">
-          <button
-            className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-4 text-xl lg:text-2xl px-24
+          <div className=" text-center">
+            <a href="https://magreach.ir">
+              <button
+                className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-1 text-xl lg:text-2xl px-24 md:px-44
           hover:bg-[#2B2845] hover:text-white hover:inner-border-2 inner-border-white duration-500 font-kalamehbold "
-          >
-            ورود به وب اپلیکیشن{" "}
-          </button>
-        </a>
+              >
+                ورود به وب اپلیکیشن{" "}
+              </button>
+            </a>
+          </div>
+        </div>
       </div>
 
       <style>

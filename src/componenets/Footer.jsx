@@ -19,26 +19,26 @@ const Footer = (props) => {
   return (
     <div className="bg-[#2C2745] ">
       <div className="m-auto p-4">
-        <img className="p-4 m-auto" src={Vector3} alt="/" />
+        <img className="p-2 pt-8 m-auto" src={Vector3} alt="/" />
         <img className="p-4 m-auto" src={Vector4} alt="/" />
       </div>
       <div className=" w-3/4 mx-auto px-10 h-[0.3px] bg-[#FFFFFF]"></div>
-      <h1 className=" text-[#FFFFFF] text-lg font-kalamehregular text-center lg:text-end mx-5 md:mx-28 my-5">
+      <h1 className=" text-[#FFFFFF] text-lg font-kalamehregular text-center lg:text-end mx-5 md:mx-48 my-5">
         درباره ما
       </h1>
-      <p className=" text-[#FFFFFF] text-lg font-kalamehthin text-center lg:text-end mx-5 md:mx-32">
+      <p className=" text-[#FFFFFF] text-lg font-kalamehthin text-center lg:text-end mx-5 md:mx-48">
         پلتفرم آنلاین مگ ریچ با عنوان مدیریت کمپین های تبلیغاتی برای
         اینفلوئنسرها، فعالیت می کند. با ارائه خدمات مدیریت کمپین تبلیغاتی، به
         شما کمک می کنیم تا بهترین نتیجه را در بازاریابی و فروش خود داشته باشید.
         هدف ما از ارائه این خدمات، بهبود نتایج تبلیغاتی شرکت‌ها و کسب و کارها به
         کمک مطرح ترین اینفلوئنسرها در بازار است
       </p>
-      <div className=" flex py-10 justify-between lg:mx-44 mx-10 ">
+      <div className=" flex py-10 justify-between lg:mx-96 mx-10 ">
         <img className=" scale-50" src={telee} alt="/" />
         <img className=" scale-50" src={phonn} alt="/" />
         <img className=" scale-50" src={maill} alt="/" />
       </div>
-      <h1 className="text-[#FFFFFF] text-sm py-10 font-kalamehthin text-center">
+      <h1 className="text-[#FFFFFF] text-sm py-10 font-kalamehthin text-center ">
         © 1402 - تمامی حقوق برای مگ ریچ محفوظ است
       </h1>
       {/* <div className="md:flex text-center gap-2 items-center justify-center p-2 text-white">

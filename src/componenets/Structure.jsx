@@ -15,8 +15,8 @@ const Structure = (props) => {
           <B />
         </div>
       </div>
-      <div className="text-white text-center justify-center m-auto p-16 md:p-32">
-        <h1 className="text-4xl font-kalamehbold">تقویم محتوا</h1>
+      <div className="text-white text-center justify-center m-auto p-16 md:p-32 lg:my-20">
+        <h1 className="text-4xl font-kalamehbold lg:my-4">تقویم محتوا</h1>
         <h2 className=" text-2xl font-kalamehregular">
           خودتو برای همه رویدادها اماده کن
         </h2>
@@ -32,17 +32,15 @@ const Structure = (props) => {
           </div>
         </div>
 
-        <div className=" text-center m-auto">
+        <div className=" text-center m-auto lg:mt-16">
           <div className="text-white text-center p-10 m-auto">
-            <h1 className=" font-kalamehbold">نرخ دهی انواع کمپین ها</h1>
-            <h2 className=" font-kalamehbold">قیمت هرنوع کمپین رو مشخص کن</h2>
+            <h1 className=" font-kalamehbold lg:text-2xl lg:my-5">
+              نرخ دهی انواع کمپین ها
+            </h1>
+            <h2 className=" font-kalamehbold lg:text-xl ">
+              قیمت هرنوع کمپین رو مشخص کن
+            </h2>
           </div>
-          <button
-            className="l text-center border-2 border-white rounded-full px-20 py-2 md:px-32 md:py-4 lg:px-96 lg:py-5 mx-auto justify-center
-          text-xl text-white font-kalamehbold  hover:bg-white hover:text-[#2B2845] hover:inner-border-2 inner-border-[#2B2845] duration-500"
-          >
-            ورود به اپلیکیشن
-          </button>
         </div>
       </div>
 
