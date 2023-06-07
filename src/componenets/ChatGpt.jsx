@@ -12,7 +12,7 @@ function ChatGpt() {
   const options = useMemo(() => {
     return {
       root: null,
-      threshold: 0.5,
+      threshold: 0,
     };
   }, []);
   useEffect(() => {
@@ -37,7 +37,10 @@ function ChatGpt() {
     <div className=" lg:h-[700px] md:h-[750] h-[720px]">
       <div className=" grid md:grid-cols-2 ">
         {/* <div ref={targetRef} className="mobile-player h-[1px] bg-black"></div> */}
-        <div className="md:col-start-2 mt-10 md:mt-24 h-[500px]">
+        <div
+          className="md:col-start-2 mt-10 md:mt-24 h-[500px]"
+          ref={targetRef}
+        >
           {visible && (
             <div>
               <div className="desktop-player">
@@ -50,7 +53,7 @@ function ChatGpt() {
           )}
         </div>
         <div className=" mx-5 lg:mx-20 mt-[-200px] lg:mt-[-400px] md:mt-[-450px] md:col-start-1">
-          <div className="" ref={targetRef}>
+          <div className="">
             <p className=" text-[#2B2845] text-2xl lg:text-4xl font-kalamehbold lg:text-end text-center rtl-grid">
               کمپین بگیر و برای تولید محتوا بصورت رایگان از
               <br />

@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from "react";
 import test from "../img/test13.mp4";
+import thumbnail from "../img/thumbnail.jpg";
 import ReactPlayer from "react-player";
 
 function VideoCom() {
@@ -14,13 +15,13 @@ function VideoCom() {
             loop={true}
             height={550}
             width={900}
-            // config={{
-            //   file: {
-            //     attributes: {
-            //       poster: chatgpt,
-            //     },
-            //   },
-            // }}
+            config={{
+              file: {
+                attributes: {
+                  poster: thumbnail,
+                },
+              },
+            }}
           />
         </div>
         <div className="mobile-player my-10">
