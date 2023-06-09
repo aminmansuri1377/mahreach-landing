@@ -12,7 +12,7 @@ const Faq = (props) => {
               className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10  "
             />
             <div className="bg-white border-[1px] border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center ">
-              <h1 className=" font-kalamehbold mx-auto text-[14px] md:text-base lg:text-lg px-2">
+              <h1 className=" font-PeydaBold mx-auto text-[14px] md:text-base lg:text-lg px-2">
                 لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
               </h1>
             </div>
@@ -21,7 +21,7 @@ const Faq = (props) => {
             </div>
             <div className="overflow-hidden rounded-[25px] inner-border-[1px] border-gray-100 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
               <div className="p-4">
-                <p className=" font-kalamehregular mx-auto text-right text-base">
+                <p className=" font-PeydaRegular mx-auto text-right text-base">
                   لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
                   استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و
                   مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی
@@ -38,7 +38,7 @@ const Faq = (props) => {
               className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10 "
             />
             <div className="bg-white border-[1px] border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center">
-              <h1 className=" font-kalamehbold mx-auto text-[14px] md:text-base lg:text-lg">
+              <h1 className=" font-PeydaBold mx-auto text-[14px] md:text-base lg:text-lg">
                 لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
               </h1>
             </div>
@@ -47,7 +47,7 @@ const Faq = (props) => {
             </div>
             <div className="overflow-hidden rounded-[25px] inner-border-[1px] border-gray-200 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
               <div className="p-4">
-                <p className=" font-kalamehregular mx-auto text-base text-right">
+                <p className=" font-PeydaRegular mx-auto text-base text-right">
                   لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
                   استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و
                   مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی
@@ -66,7 +66,7 @@ const Faq = (props) => {
               className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10 "
             />
             <div className="bg-white border-[1px] border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center">
-              <h1 className=" font-kalamehbold mx-auto text-[14px] md:text-base lg:text-lg">
+              <h1 className=" font-PeydaBold mx-auto text-[14px] md:text-base lg:text-lg">
                 لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
               </h1>
             </div>
@@ -75,7 +75,7 @@ const Faq = (props) => {
             </div>
             <div className="overflow-hidden rounded-[25px] inner-border-[1px] border-gray-200 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
               <div className="p-4">
-                <p className=" font-kalamehregular mx-auto text-base text-right">
+                <p className=" font-PeydaRegular mx-auto text-base text-right">
                   لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
                   استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و
                   مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی
@@ -92,7 +92,7 @@ const Faq = (props) => {
               className=" peer absolute top-0 inset-x-0 w-full h-12 cursor-pointer opacity-0 z-10 "
             />
             <div className="bg-white border-[1px] border-gray-200 rounded-[25px] h-12 w-full pl-5 flex items-center">
-              <h1 className=" font-kalamehbold mx-auto text-[14px] md:text-base lg:text-lg">
+              <h1 className=" font-PeydaBold mx-auto text-[14px] md:text-base lg:text-lg">
                 لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم؟
               </h1>
             </div>
@@ -101,7 +101,7 @@ const Faq = (props) => {
             </div>
             <div className="overflow-hidden rounded-[25px] inner-border-[1px] border-gray-200 transition-all duration-500 max-h-0 peer-checked:max-h-40 ">
               <div className="p-4">
-                <p className=" font-kalamehregular mx-auto text-base text-right	">
+                <p className=" font-PeydaRegular mx-auto text-base text-right	">
                   لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
                   استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و
                   مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی

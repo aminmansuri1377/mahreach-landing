@@ -14,11 +14,11 @@ const NewNavBar = ({ data, accountId }) => {
           <div className=" flex gap-4">
             <div className="">
               {data ? (
-                <h1 className="mt-1 font-kalamehbold">
+                <h1 className="mt-1 font-PeydaBold">
                   عزیز به مگریچ خوش آمدی {data.name}
                 </h1>
               ) : (
-                <h1 className=" mt-1 font-kalamehbold">به مگریچ خوش آمدی</h1>
+                <h1 className=" mt-1 font-PeydaBold">به مگریچ خوش آمدی</h1>
               )}
             </div>
             <div>
@@ -51,11 +51,11 @@ const NewNavBar = ({ data, accountId }) => {
             </div>
             <div className=" border-[1px] border-gray-700 rounded-full px-24 py-2">
               {data ? (
-                <h1 className="mt-1 font-kalamehbold">
+                <h1 className="mt-1 font-PeydaBold">
                   عزیز به مگریچ خوش آمدی {data.name}
                 </h1>
               ) : (
-                <h1 className=" mt-1 font-kalamehbold">به مگریچ خوش آمدی</h1>
+                <h1 className=" mt-1 font-PeydaBold">به مگریچ خوش آمدی</h1>
               )}
             </div>
           </div>

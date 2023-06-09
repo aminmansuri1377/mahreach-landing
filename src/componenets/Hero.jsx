@@ -22,21 +22,21 @@ const Hero = () => {
         </div>
       </div>
       <div className=" justify-center m-auto text-center ">
-        <div className="mt-6 text-right">
-          <h1 className="text-black text-2xl lg:text-[32px] font-kalamehbold lg:mt-[-100px]">
-            <span className="text-[#2B2845] text-4xl lg:text-[50px] md:p-4 font-kalamehblack">
+        <div className="mt-6 md:text-right text-center ">
+          <h1 className="text-black text-xl lg:text-[25px] font-PeydaBold lg:mt-[-100px]">
+            <span className="text-[#2B2845] text-3xl lg:text-[44px] md:p-4 font-PeydaBlack">
               مگ ریچ{" "}
             </span>
             | مدیریت کمپین های تبلیغاتی
           </h1>
-          <p className="text-right md:mt-8 px-6 pb-4 pt-2 font-kalamehregular lg:w-[500px] lg:text-[24px] leading-8">
+          <p className="md:text-right text-center md:mt-8 px-6 lg:px-2 pb-4 pt-2 font-PeydaRegular lg:w-[500px] text-xl lg:text-[24px] leading-8">
             ما تجربه‌ای شگفت‌انگیز در مدیریت کمپین های تبلیغاتی برای شما فراهم
             میکنیم
           </p>
-          <a href="https://magreach.ir">
+          <a href="https://magreach.ir" className=" text-center">
             <button
-              className="lg:w-[450px] w-[300px] mx-auto border-2 border-[#2B2845] rounded-full py-1 justify-center text-xl lg:text-2xl
-          hover:bg-[#2B2845] hover:text-white hover:inner-border-2 inner-border-white duration-500 font-kalamehbold "
+              className="lg:w-[450px] w-[350px] mx-auto border-2 border-[#2B2845] rounded-full py-1 justify-center text-sm md:text-xl lg:text-2xl
+          hover:bg-[#2B2845] hover:text-white hover:inner-border-2 inner-border-white duration-500 font-PeydaBold "
             >
               ورود به وب اپلیکیشن{" "}
             </button>

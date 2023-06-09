@@ -45,10 +45,10 @@ const A = () => {
           <source src={image01} type="video/webm"></source>
         </video> */}
       </div>
-      <h1 className=" font-kalamehbold text-2xl p-2 mt-8">
+      <h1 className=" font-PeydaBold text-2xl p-2 mt-8">
         مدیریت همزمان کمپین ها
       </h1>
-      <h2 className=" font-kalamehregular text-xl p-2">
+      <h2 className=" font-PeydaRegular text-xl p-2">
         کمپین هارو راحت مدیریت کن
       </h2>
     </div>

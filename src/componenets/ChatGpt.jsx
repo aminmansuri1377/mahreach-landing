@@ -34,7 +34,7 @@ function ChatGpt() {
     },
   };
   return (
-    <div className=" lg:h-[700px] md:h-[750] h-[720px]">
+    <div className=" lg:h-[700px] md:h-[750] h-[720px] mb-20 md:mb-5 lg:mb-0">
       <div className=" grid md:grid-cols-2 ">
         {/* <div ref={targetRef} className="mobile-player h-[1px] bg-black"></div> */}
         <div
@@ -54,26 +54,17 @@ function ChatGpt() {
         </div>
         <div className=" mx-5 lg:mx-20 mt-[-200px] lg:mt-[-475px] md:mt-[-450px] md:col-start-1">
           <div className="">
-            <p className=" text-[#2B2845] text-2xl lg:text-6xl font-kalamehbold lg:text-end text-center rtl-grid lg:px-10">
-              کمپین بگیر و برای تولید محتوا بصورت رایگان از
-              <br />
+            <h1 className="text-[#2B2845] text-2xl lg:text-5xl font-PeydaBold lg:text-center text-center">
+              کمپین بگیر و برای تولید
+            </h1>
+            <h1 className="text-[#2B2845] text-2xl lg:text-5xl font-PeydaBold lg:text-center text-center my-5">
+              محتوا بصورت رایگان از{" "}
+            </h1>
+            <h1 className="text-[#2B2845] text-2xl lg:text-5xl font-PeydaBold lg:text-center text-center my-5">
               استفاده کن Chat GPT 4
-            </p>
-            {/* <div ref={targetRef} className="desktop-player h-[1px]"></div> */}
-
-            {/* <p className=" text-[#2B2845] text-2xl lg:text-5xl font-kalamehbold lg:text-end text-center">
-              کمپین بگیر و برای تولید محتوا بصورت رایگان از
-              </p>
-              <div className=" lg:mt-[-50px] text-center">
-              <span className="text-[#2B2845] text-2xl lg:text-5xl font-kalamehbold">
-                استفاده کن
-                </span>
-                <span className=" lg:text-6xl text-[#2B2845] text-2xl mx-2 font-kalamehbold">
-                Chat GPT 4
-                </span>
-              </div> */}
+            </h1>
           </div>
-          <p className="lg:text-end  text-center py-5 md:px-10 ">
+          <p className="lg:text-end  text-center py-5 ">
             در وب اپلیکیشن مگ ریچ بدون نیاز به نصب هیچ برنامه مجزایی به صورت
             رایگان و در کمترین زمان به Chat Gpt دسترسی دارید. شما میتونید برای
             تولید محتوا، برنامه‌ریزی و تعیین استراتژی، تحلیل کمپین‌ها، هدفگذاری
@@ -82,8 +73,8 @@ function ChatGpt() {
           <div className=" text-center">
             <a href="https://magreach.ir">
               <button
-                className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-1 text-xl lg:text-2xl px-24 md:px-44
-          hover:bg-[#2B2845] hover:text-white hover:inner-border-2 inner-border-white duration-500 font-kalamehbold "
+                className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-1 text-base lg:text-xl px-24 md:px-52
+          hover:bg-[#2B2845] hover:text-white hover:inner-border-2 inner-border-white duration-500 font-PeydaBold "
               >
                 ورود به وب اپلیکیشن{" "}
               </button>

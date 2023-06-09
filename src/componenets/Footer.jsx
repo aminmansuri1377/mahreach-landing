@@ -23,10 +23,10 @@ const Footer = (props) => {
         <img className="p-4 m-auto" src={Vector4} alt="/" />
       </div>
       <div className=" w-3/4 mx-auto px-10 h-[0.3px] bg-[#FFFFFF]"></div>
-      <h1 className=" text-[#FFFFFF] text-lg font-kalamehregular text-center lg:text-end mx-5 md:mx-48 my-5">
+      <h1 className=" text-[#FFFFFF] text-lg font-PeydaRegular text-center lg:text-end mx-5 md:mx-48 my-5">
         درباره ما
       </h1>
-      <p className=" text-[#FFFFFF] text-lg font-kalamehthin text-center lg:text-end mx-5 md:mx-48">
+      <p className=" text-[#FFFFFF] text-sm md:text-lg font-PeydaThin text-center lg:text-end mx-5 md:mx-48">
         پلتفرم آنلاین مگ ریچ با عنوان مدیریت کمپین های تبلیغاتی برای
         اینفلوئنسرها، فعالیت می کند. با ارائه خدمات مدیریت کمپین تبلیغاتی، به
         شما کمک می کنیم تا بهترین نتیجه را در بازاریابی و فروش خود داشته باشید.
@@ -38,15 +38,15 @@ const Footer = (props) => {
         <img className=" scale-50" src={phonn} alt="/" />
         <img className=" scale-50" src={maill} alt="/" />
       </div>
-      <h1 className="text-[#FFFFFF] text-sm py-10 font-kalamehthin text-center ">
+      <h1 className="text-[#FFFFFF] text-[12px] py-10 font-PeydaThin text-center ">
         © 1402 - تمامی حقوق برای مگ ریچ محفوظ است
       </h1>
       {/* <div className="md:flex text-center gap-2 items-center justify-center p-2 text-white">
-        <div className="flex text-center gap-2 items-center justify-center p-2 font-kalamehregular">
+        <div className="flex text-center gap-2 items-center justify-center p-2 font-PeydaRegular">
           <h1>میدان هروی، خیابان موسوی، کوچه فرید</h1>
           <ImLocation size={20} />
         </div>
-        <div className="flex text-center gap-2 items-center justify-center p-2 font-kalamehregular">
+        <div className="flex text-center gap-2 items-center justify-center p-2 font-PeydaRegular">
           <BsFillTelephoneFill />
           <h1>021-77689545</h1>
         </div>
@@ -61,7 +61,7 @@ const Footer = (props) => {
         {Links.map((link) => (
           <li
             key={link.name}
-            className="md:text-lg text-sm font-kalamehregular pb-5"
+            className="md:text-lg text-sm font-PeydaRegular pb-5"
           >
             <a
               href={link.link}

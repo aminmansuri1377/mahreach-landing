@@ -42,8 +42,8 @@ const B = () => {
           <source src={image02} type="video/webm"></source>
         </video> */}
       </div>
-      <h1 className="pt-8 font-kalamehbold text-3xl p-2">یادآور کمپین ها</h1>
-      <h2 className=" font-kalamehregular text-xl p-2">دیگه هیچی یادت نمیره</h2>
+      <h1 className="pt-8 font-PeydaBold text-3xl p-2">یادآور کمپین ها</h1>
+      <h2 className=" font-PeydaRegular text-xl p-2">دیگه هیچی یادت نمیره</h2>
     </div>
   );
 };

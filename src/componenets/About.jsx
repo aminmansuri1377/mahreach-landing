@@ -4,10 +4,10 @@ const About = (props) => {
   return (
     <div className="">
       <div className=" w-full m-auto text-center flex flex-col justify-center p-8">
-        <h1 className="bg-white text-2xl text-[#000300] font-bold md:py-8 p-4 font-kalamehbold">
+        <h1 className="bg-white text-2xl text-[#000300] font-bold md:py-8 p-4 font-PeydaBold">
           درباره مگریچ
         </h1>
-        <p className="text-xl text-gray-500 my-2 p-2 font-kalamehregular md:px-24">
+        <p className="text-xl text-gray-500 my-2 p-2 font-PeydaRegular md:px-24">
           لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با
           استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در
           ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز، و

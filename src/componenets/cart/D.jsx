@@ -41,8 +41,8 @@ const D = () => {
           <source src={image03} type="video/webm"></source>
         </video> */}
       </div>
-      <h1 className=" font-kalamehbold text-3xl p-2 mt-10">دریافت پول مطمئن</h1>
-      <h2 className=" font-kalamehregular text-xl p-2">
+      <h1 className=" font-PeydaBold text-3xl p-2 mt-10">دریافت پول مطمئن</h1>
+      <h2 className=" font-PeydaRegular text-xl p-2">
         دیگه نگران دریافت پولت نیستی
       </h2>
     </div>

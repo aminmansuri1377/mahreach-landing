@@ -9,14 +9,14 @@ import Avatar from "../img/Avatar.png";
 const Costumer = (orops) => {
   return (
     <div className="text-center py-10 px-2  bg-gradient-to-b from-[#EEF3FF] to-white">
-      <div className="text-center text-3xl text-bold p-4 font-kalamehregular">
+      <div className="text-center text-3xl text-bold p-4 font-PeydaRegular">
         <h1>مشتریان ما چه میگویند</h1>
       </div>
       <div>
         <Swiper
           navigation={true}
           modules={[Navigation]}
-          className="mySwiper font-kalamehthin text-lg"
+          className="mySwiper font-PeydaThin text-lg"
         >
           <SwiperSlide>
             <p className="px-20 py-8">

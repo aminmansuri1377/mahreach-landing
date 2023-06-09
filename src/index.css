@@ -18,3 +18,19 @@
   font-family: "KALAMEH-THIN";
   src: url("../public/font/KalamehWeb_thin.ttf");
 }
+@font-face {
+  font-family: "PEYDA-THIN";
+  src: url("../public/font/Peyda-Thin.ttf");
+}
+@font-face {
+  font-family: "PEYDA-REGULAR";
+  src: url("../public/font/Peyda-Regular.ttf");
+}
+@font-face {
+  font-family: "PEYDA-BOLD";
+  src: url("../public/font/Peyda-Bold.ttf");
+}
+@font-face {
+  font-family: "PEYDA-BLACK";
+  src: url("../public/font/Peyda-Black.ttf");
+}

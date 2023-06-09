@@ -8,6 +8,10 @@ module.exports = {
         kalamehbold: ["KALAMEH-BOLD", "cursive"],
         kalamehregular: ["KALAMEH-REGULAR", "cursive"],
         kalamehthin: ["KALAMEH-THIN", "cursive"],
+        PeydaThin: ["PEYDA-REGULAR", "cursive"],
+        PeydaRegular: ["PEYDA-THIN", "cursive"],
+        PeydaBold: ["PEYDA-BOLD", "cursive"],
+        PeydaBlack: ["PEYDA-BLACK", "cursive"],
       },
 
       backgroundImage: () => ({

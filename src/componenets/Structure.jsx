@@ -16,8 +16,8 @@ const Structure = (props) => {
         </div>
       </div>
       <div className="text-white text-center justify-center m-auto p-16 md:p-32 lg:my-20">
-        <h1 className="text-4xl font-kalamehbold lg:my-4">تقویم محتوا</h1>
-        <h2 className=" text-2xl font-kalamehregular">
+        <h1 className="text-4xl font-PeydaBold my-4">تقویم محتوا</h1>
+        <h2 className=" text-2xl font-PeydaRegular">
           خودتو برای همه رویدادها اماده کن
         </h2>
       </div>
@@ -34,10 +34,10 @@ const Structure = (props) => {
 
         <div className=" text-center m-auto lg:mt-16">
           <div className="text-white text-center p-10 m-auto">
-            <h1 className=" font-kalamehbold lg:text-2xl lg:my-5">
+            <h1 className=" font-PeydaBold lg:text-2xl my-5">
               نرخ دهی انواع کمپین ها
             </h1>
-            <h2 className=" font-kalamehbold lg:text-xl ">
+            <h2 className=" font-PeydaBold lg:text-xl ">
               قیمت هرنوع کمپین رو مشخص کن
             </h2>
           </div>

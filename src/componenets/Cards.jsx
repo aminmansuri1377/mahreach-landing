@@ -129,14 +129,14 @@ const Cards = (props) => {
   return (
     <div className=" w-full py-[3rem] px-4 bg-white">
       <div>
-        <h1 className="text-center text-3xl text-bold p-8 font-kalamehblack">
+        <h1 className="text-center text-3xl text-bold p-8 font-PeydaBlack">
           چرا مگریچ؟
         </h1>
       </div>
       <div className="max-w-[1240px] mx-auto grid md:grid-cols-4 gap-5">
-        <div className="bg-white w-full flex flex-col p-4 my-4 rounded-lg hover:scale-105 duration-300">
+        <div className="bg-white w-full flex flex-col p-3 rounded-lg hover:scale-105 duration-300">
           <div
-            className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px] xs:p-0"
+            className="bg-[#EEF3FF] rounded-full text-center m-auto w-[163px] h-[163px] xs:p-0"
             ref={targetRef1}
           >
             {visible1 && (
@@ -144,10 +144,10 @@ const Cards = (props) => {
             )}
           </div>
 
-          <h1 className="text-2xl font-bold text-center py-8 font-kalamehbold">
+          <h1 className="text-2xl font-bold text-center pt-7 md:pt-3 pb-7 font-PeydaBold">
             برنامه ریزی
           </h1>
-          <p className="text-center font-kalamehregular">
+          <p className="text-center font-PeydaRegular">
             با استفاده از تقویم محتوی، می‌توانید کمپین‌های خود را به بهترین شکل
             ممکن برنامه‌ریزی کرده و از بهترین زمان ممکن برای اجرای آن‌ها استفاده
             کنید
@@ -164,15 +164,15 @@ const Cards = (props) => {
               </div>
             )}
           </div>
-          <h1 className="text-2xl font-bold text-center py-8 font-kalamehbold">
+          <h1 className="text-2xl font-bold text-center pt-7 pb-8  font-PeydaBold">
             صرفه جویی در زمان
           </h1>
-          <p className="text-center font-kalamehregular">
+          <p className="text-center font-PeydaRegular">
             با استفاده از پلتفرم ما، می‌توانید بدون ایجاد تأخیر و با صرف کمترین
             زمان ممکن کمپین تبلیغاتی خود را، راه اندازی کنید
           </p>
         </div>
-        <div className="bg-white w-full flex flex-col p-4 my-4 rounded-lg hover:scale-105 duration-300">
+        <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300">
           <div
             className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px] xs:p-0"
             ref={targetRef3}
@@ -184,10 +184,10 @@ const Cards = (props) => {
             )}
           </div>
 
-          <h1 className="text-2xl font-bold text-center py-8 font-kalamehbold">
+          <h1 className="text-2xl font-bold text-center py-8 md:pt-0 md:pb-10 font-PeydaBold">
             قابلیت هوش مصنوعی{" "}
           </h1>
-          <p className="text-center font-kalamehregular">
+          <p className="text-center font-PeydaRegular">
             دسترسی آسان و سریع و تعامل با ربات Chat Gpt در تمام جنبه های مدیریت
             کمپین ها به شما کمک میکند و هیچ یک از سوالات شما را بی پاسخ نخواهد
             گذاشت.
@@ -203,10 +203,10 @@ const Cards = (props) => {
             )}
           </div>
 
-          <h1 className="text-2xl font-bold text-center py-8 font-kalamehbold">
+          <h1 className="text-2xl font-bold text-center py-8 font-PeydaBold">
             امنیت بالا
           </h1>
-          <p className="text-center font-kalamehregular">
+          <p className="text-center font-PeydaRegular">
             ما برای حفظ اطلاعات شما از تکنولوژی امنیتی پیشرفته استفاده می‌کنیم
             تا هرگونه دسترسی غیرمجاز به اطلاعات شما جلوگیری شود
           </p>

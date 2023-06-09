@@ -31,7 +31,7 @@ const Navbar = () => {
             {Links.map((link) => (
               <li
                 key={link.name}
-                className="md:ml-8 text-xl md:my-0 my-7 font-kalamehregular "
+                className="md:ml-8 text-xl md:my-0 my-7 font-PeydaRegular "
               >
                 <a
                   href={link.link}
@@ -42,7 +42,7 @@ const Navbar = () => {
               </li>
             ))}
             <a href="https://magreach.ir">
-              <button className=" text-xl bg-[#EDF2FF] font-kalamehregular text-gray-800 hover:text-gray-400 duration-500 py-2 px-6 rounded-xl md:ml-8 ">
+              <button className=" text-xl bg-[#EDF2FF] font-PeydaRegular text-gray-800 hover:text-gray-400 duration-500 py-2 px-6 rounded-xl md:ml-8 ">
                 ثبت نام | ورود
               </button>
             </a>

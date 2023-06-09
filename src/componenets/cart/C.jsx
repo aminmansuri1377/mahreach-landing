@@ -41,8 +41,8 @@ const C = () => {
           <source src={image04} type="video/webm"></source>
         </video> */}
       </div>
-      <h1 className=" font-kalamehbold text-3xl p-2 mt-8">لیست تبلیغات</h1>
-      <h2 className=" font-kalamehregular text-xl p-2">
+      <h1 className=" font-PeydaBold text-3xl p-2 mt-8">لیست تبلیغات</h1>
+      <h2 className=" font-PeydaRegular text-xl p-2">
         تبلیغات برندهارو تو مشتت بگیر
       </h2>
     </div>
