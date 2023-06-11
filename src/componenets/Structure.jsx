@@ -32,12 +32,12 @@ const Structure = (props) => {
           </div>
         </div>
 
-        <div className=" text-center m-auto lg:mt-16">
+        <div className=" text-center m-auto lg:mt-16 xl:mb-10">
           <div className="text-white text-center p-10 m-auto">
             <h1 className=" font-PeydaBold lg:text-2xl my-5">
               نرخ دهی انواع کمپین ها
             </h1>
-            <h2 className=" font-PeydaBold lg:text-xl ">
+            <h2 className=" font-PeydaRegular lg:text-xl ">
               قیمت هرنوع کمپین رو مشخص کن
             </h2>
           </div>

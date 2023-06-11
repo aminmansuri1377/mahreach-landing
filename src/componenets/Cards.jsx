@@ -212,6 +212,16 @@ const Cards = (props) => {
           </p>
         </div>
       </div>
+      <div className=" text-center">
+        <a href="https://magreach.ir">
+          <button
+            className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-3 text-base lg:text-xl px-24 md:px-48
+          hover:bg-[#2B2845] hover:text-white hover:inner-border-2 inner-border-white duration-500 font-PeydaBold "
+          >
+            ورود به وب اپلیکیشن{" "}
+          </button>
+        </a>
+      </div>
     </div>
   );
 };

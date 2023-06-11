@@ -53,27 +53,28 @@ function ChatGpt() {
           )}
         </div>
         <div className=" mx-5 lg:mx-20 mt-[-200px] lg:mt-[-475px] md:mt-[-450px] md:col-start-1">
-          <div className="">
-            <h1 className="text-[#2B2845] text-2xl lg:text-5xl font-PeydaBold lg:text-center text-center">
+          <div className="mx-4">
+            <h1 className="text-[#2B2845] text-2xl lg:text-5xl font-PeydaBold lg:text-end text-center">
               کمپین بگیر و برای تولید
             </h1>
-            <h1 className="text-[#2B2845] text-2xl lg:text-5xl font-PeydaBold lg:text-center text-center my-5">
+            <h1 className="text-[#2B2845] text-2xl lg:text-5xl font-PeydaBold lg:text-end text-center my-5">
               محتوا بصورت رایگان از{" "}
             </h1>
-            <h1 className="text-[#2B2845] text-2xl lg:text-5xl font-PeydaBold lg:text-center text-center my-5">
+            <h1 className="text-[#2B2845] text-2xl lg:text-5xl font-PeydaBold lg:text-end text-center my-5">
               استفاده کن Chat GPT 4
             </h1>
           </div>
-          <p className="lg:text-end  text-center py-5 ">
+          <p className="lg:text-end md:px-5  text-center py-5">
             در وب اپلیکیشن مگ ریچ بدون نیاز به نصب هیچ برنامه مجزایی به صورت
             رایگان و در کمترین زمان به Chat Gpt دسترسی دارید. شما میتونید برای
             تولید محتوا، برنامه‌ریزی و تعیین استراتژی، تحلیل کمپین‌ها، هدفگذاری
-            کمپین و... از تمام قابلیت های ChatGpt4 استفاده کنید
+            کمپین و... از تمام قابلیت های <br />
+            استفاده کنید<span>ChatGpt4</span>
           </p>
           <div className=" text-center">
             <a href="https://magreach.ir">
               <button
-                className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-1 text-base lg:text-xl px-24 md:px-52
+                className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-3 text-base lg:text-xl px-24 md:px-48
           hover:bg-[#2B2845] hover:text-white hover:inner-border-2 inner-border-white duration-500 font-PeydaBold "
               >
                 ورود به وب اپلیکیشن{" "}
