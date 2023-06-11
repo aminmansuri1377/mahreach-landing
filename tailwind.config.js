@@ -12,6 +12,7 @@ module.exports = {
         PeydaRegular: ["PEYDA-THIN", "cursive"],
         PeydaBold: ["PEYDA-BOLD", "cursive"],
         PeydaBlack: ["PEYDA-BLACK", "cursive"],
+        PeydaMedium: ["PEYDA-MEDIUM", "cursive"],
       },
 
       backgroundImage: () => ({

@@ -134,28 +134,27 @@ const Cards = (props) => {
         </h1>
       </div>
       <div className="max-w-[1240px] mx-auto grid md:grid-cols-4 gap-5">
-        <div className="bg-white w-full flex flex-col p-3 rounded-lg hover:scale-105 duration-300">
+        <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300">
           <div
-            className="bg-[#EEF3FF] rounded-full text-center m-auto w-[163px] h-[163px] xs:p-0"
+            className="bg-[#EEF3FF] rounded-full text-center mx-auto w-[163px] h-[163px] my-8"
             ref={targetRef1}
           >
             {visible1 && (
               <Lottie options={defaultOptions3} height={150} width={150} />
             )}
           </div>
-
-          <h1 className="text-2xl font-bold text-center pt-7 md:pt-3 pb-7 font-PeydaBold">
-            برنامه ریزی
-          </h1>
-          <p className="text-center font-PeydaRegular">
-            با استفاده از تقویم محتوی، می‌توانید کمپین‌های خود را به بهترین شکل
-            ممکن برنامه‌ریزی کرده و از بهترین زمان ممکن برای اجرای آن‌ها استفاده
-            کنید
-          </p>
+          <div className=" text-center">
+            <h1 className="text-2xl font-bold font-PeydaBold">برنامه ریزی</h1>
+            <p className="text-center font-PeydaMedium my-6">
+              با استفاده از تقویم محتوی، می‌توانید کمپین‌های خود را به بهترین
+              شکل ممکن برنامه‌ریزی کرده و از بهترین زمان ممکن برای اجرای آن‌ها
+              استفاده کنید
+            </p>
+          </div>
         </div>
-        <div className="bg-white w-full flex flex-col p-4 my-4 rounded-lg hover:scale-105 duration-300 ">
+        <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300 ">
           <div
-            className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px]"
+            className="bg-[#EEF3FF] rounded-full text-center mx-auto p-2 w-[163px] h-[163px] my-8"
             ref={targetRef2}
           >
             {visible2 && (
@@ -164,17 +163,19 @@ const Cards = (props) => {
               </div>
             )}
           </div>
-          <h1 className="text-2xl font-bold text-center pt-7 pb-8  font-PeydaBold">
-            صرفه جویی در زمان
-          </h1>
-          <p className="text-center font-PeydaRegular">
-            با استفاده از پلتفرم ما، می‌توانید بدون ایجاد تأخیر و با صرف کمترین
-            زمان ممکن کمپین تبلیغاتی خود را، راه اندازی کنید
-          </p>
+          <div className=" text-center">
+            <h1 className="text-2xl font-bold font-PeydaBold">
+              صرفه جویی در زمان
+            </h1>
+            <p className="text-center font-PeydaMedium my-6">
+              با استفاده از پلتفرم ما، می‌توانید بدون ایجاد تأخیر و با صرف
+              کمترین زمان ممکن کمپین تبلیغاتی خود را، راه اندازی کنید
+            </p>
+          </div>
         </div>
         <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300">
           <div
-            className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px] xs:p-0"
+            className="bg-[#EEF3FF] rounded-full text-center mx-auto w-[163px] h-[163px]  my-8 p-2 xs:p-0"
             ref={targetRef3}
           >
             {visible2 && (
@@ -183,19 +184,20 @@ const Cards = (props) => {
               </div>
             )}
           </div>
-
-          <h1 className="text-2xl font-bold text-center py-8 md:pt-0 md:pb-10 font-PeydaBold">
-            قابلیت هوش مصنوعی{" "}
-          </h1>
-          <p className="text-center font-PeydaRegular">
-            دسترسی آسان و سریع و تعامل با ربات Chat Gpt در تمام جنبه های مدیریت
-            کمپین ها به شما کمک میکند و هیچ یک از سوالات شما را بی پاسخ نخواهد
-            گذاشت.
-          </p>
+          <div className=" text-center">
+            <h1 className="text-2xl font-bold font-PeydaBold">
+              قابلیت هوش مصنوعی{" "}
+            </h1>
+            <p className="text-center font-PeydaMedium my-6">
+              دسترسی آسان و سریع و تعامل با ربات Chat Gpt در تمام جنبه های
+              مدیریت کمپین ها به شما کمک میکند و هیچ یک از سوالات شما را بی پاسخ
+              نخواهد گذاشت.
+            </p>
+          </div>
         </div>
-        <div className="bg-white w-full flex flex-col p-4 my-4 rounded-lg hover:scale-105 duration-300">
+        <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300">
           <div
-            className="bg-[#EEF3FF] rounded-full text-center m-auto p-2 w-[163px] h-[163px]"
+            className="bg-[#EEF3FF] rounded-full text-center mx-auto p-2 w-[163px] h-[163px] my-8"
             ref={targetRef4}
           >
             {visible4 && (
@@ -203,13 +205,13 @@ const Cards = (props) => {
             )}
           </div>
 
-          <h1 className="text-2xl font-bold text-center py-8 font-PeydaBold">
-            امنیت بالا
-          </h1>
-          <p className="text-center font-PeydaRegular">
-            ما برای حفظ اطلاعات شما از تکنولوژی امنیتی پیشرفته استفاده می‌کنیم
-            تا هرگونه دسترسی غیرمجاز به اطلاعات شما جلوگیری شود
-          </p>
+          <div className=" text-center">
+            <h1 className="text-2xl font-bold font-PeydaBold">امنیت بالا</h1>
+            <p className="text-center font-PeydaMedium my-6">
+              ما برای حفظ اطلاعات شما از تکنولوژی امنیتی پیشرفته استفاده می‌کنیم
+              تا هرگونه دسترسی غیرمجاز به اطلاعات شما جلوگیری شود
+            </p>
+          </div>
         </div>
       </div>
       <div className=" text-center">

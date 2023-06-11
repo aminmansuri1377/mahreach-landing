@@ -64,7 +64,7 @@ function ChatGpt() {
               استفاده کن Chat GPT 4
             </h1>
           </div>
-          <p className="lg:text-end md:px-5  text-center py-5">
+          <p className="lg:text-end md:px-5 font-PeydaMedium text-center py-5">
             در وب اپلیکیشن مگ ریچ بدون نیاز به نصب هیچ برنامه مجزایی به صورت
             رایگان و در کمترین زمان به Chat Gpt دسترسی دارید. شما میتونید برای
             تولید محتوا، برنامه‌ریزی و تعیین استراتژی، تحلیل کمپین‌ها، هدفگذاری

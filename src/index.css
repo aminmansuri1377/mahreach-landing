@@ -27,6 +27,10 @@
   src: url("../public/font/Peyda-Regular.ttf");
 }
 @font-face {
+  font-family: "PEYDA-MEDIUM";
+  src: url("../public/font/Peyda-Medium.ttf");
+}
+@font-face {
   font-family: "PEYDA-BOLD";
   src: url("../public/font/Peyda-Bold.ttf");
 }

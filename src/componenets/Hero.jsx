@@ -29,7 +29,7 @@ const Hero = () => {
             </span>
             | مدیریت کمپین های تبلیغاتی
           </h1>
-          <p className="md:text-right text-center md:mt-8 px-6 lg:px-2 pb-6 pt-2 font-PeydaRegular lg:w-[600px] text-xl lg:text-[32px] leading-10">
+          <p className="md:text-right text-center md:mt-8 px-6 lg:px-2 pb-6 pt-2 font-PeydaMedium lg:w-[620px] text-xl lg:text-[24px] leading-10">
             ما تجربه‌ای شگفت‌انگیز در مدیریت کمپین های تبلیغاتی برای شما فراهم
             میکنیم
           </p>
