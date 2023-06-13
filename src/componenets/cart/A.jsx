@@ -16,15 +16,15 @@ const A = () => {
   return (
     <div
       className="bg-gradient-to-tl from-[#2C2745] via-[#2C2745] to-[#494173] text-white rounded-[75px]
-        shadow-lg text-center md:absolute lg:right-80 py-12 lg:mt-[-60px] right-0 mt-[-50px] justify-center md:px-8 w-3/4 lg:w-1/4 mx-auto lg:mx-0 md:w-2/5 md:mx-5"
+        shadow-lg text-center md:absolute lg:right-80 py-16 lg:mt-[-60px] right-0 mt-[-50px] justify-center md:px-8 w-4/5 lg:w-1/4 mx-auto lg:mx-0 md:w-2/5 md:mx-5"
     >
       <div className="">
         <div className=" py-6">
           <Lottie
             options={defaultOptions}
             isClickToPauseDisabled
-            height={200}
-            width={300}
+            height={260}
+            width={340}
           />
         </div>
         <div>

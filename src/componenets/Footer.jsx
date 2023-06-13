@@ -22,7 +22,7 @@ const Footer = (props) => {
         <img className="p-2 pt-8 m-auto" src={Vector3} alt="/" />
         <img className="p-4 m-auto" src={Vector4} alt="/" />
       </div>
-      <div className=" w-3/4 mx-auto px-10 h-[0.3px] bg-[#FFFFFF]"></div>
+      <div className=" w-4/5 mx-auto px-10 h-[0.3px] bg-[#FFFFFF]"></div>
       <h1 className=" text-[#FFFFFF] text-lg font-PeydaRegular text-center lg:text-end mx-5 md:mx-48 my-5">
         درباره ما
       </h1>
@@ -38,7 +38,7 @@ const Footer = (props) => {
         <img className=" scale-50" src={phonn} alt="/" />
         <img className=" scale-50" src={maill} alt="/" />
       </div>
-      <h1 className="text-[#FFFFFF] text-[12px] py-10 font-PeydaThin text-center ">
+      <h1 className="text-[#FFFFFF] text-[10px] py-10 font-PeydaThin text-center ">
         © 1402 - تمامی حقوق برای مگ ریچ محفوظ است
       </h1>
       {/* <div className="md:flex text-center gap-2 items-center justify-center p-2 text-white">

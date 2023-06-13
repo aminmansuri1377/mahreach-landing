@@ -32,6 +32,13 @@ function VideoCom() {
             loop={true}
             height={250}
             width="100%"
+            config={{
+              file: {
+                attributes: {
+                  poster: thumbnail,
+                },
+              },
+            }}
           />
         </div>
       </div>

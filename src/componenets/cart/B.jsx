@@ -16,7 +16,7 @@ const B = () => {
   return (
     <div
       className="bg-gradient-to-tl from-[#2C2745] via-[#2C2745] to-[#494173] text-white rounded-[75px]
-      md:px-8 w-3/4 lg:w-1/4 mx-auto lg:mx-0 md:w-2/5 md:mx-5 shadow-lg py-12
+      md:px-8 w-4/5 lg:w-1/4 mx-auto lg:mx-0 md:w-2/5 md:mx-5 shadow-lg py-16
     text-center lg:ml-80 lg:mt-[60px] "
     >
       <div>
@@ -35,8 +35,8 @@ const B = () => {
         <Lottie
           options={defaultOptions}
           isClickToPauseDisabled
-          height={250}
-          width={250}
+          height={320}
+          width={320}
         />
         {/* <video preload="auto" loop={true} autoPlay={true}>
           <source src={image02} type="video/webm"></source>

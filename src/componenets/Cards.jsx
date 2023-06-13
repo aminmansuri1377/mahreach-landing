@@ -136,7 +136,7 @@ const Cards = (props) => {
       <div className="max-w-[1240px] mx-auto grid md:grid-cols-4 gap-5">
         <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300">
           <div
-            className="bg-[#EEF3FF] rounded-full text-center mx-auto w-[163px] h-[163px] my-8"
+            className="bg-[#EEF3FF] rounded-full text-center mx-auto w-[163px] h-[163px] mt-8 mb-10"
             ref={targetRef1}
           >
             {visible1 && (
@@ -154,7 +154,7 @@ const Cards = (props) => {
         </div>
         <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300 ">
           <div
-            className="bg-[#EEF3FF] rounded-full text-center mx-auto p-2 w-[163px] h-[163px] my-8"
+            className="bg-[#EEF3FF] rounded-full text-center mx-auto p-2 w-[163px] h-[163px] mt-8 mb-10"
             ref={targetRef2}
           >
             {visible2 && (
@@ -175,7 +175,7 @@ const Cards = (props) => {
         </div>
         <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300">
           <div
-            className="bg-[#EEF3FF] rounded-full text-center mx-auto w-[163px] h-[163px]  my-8 p-2 xs:p-0"
+            className="bg-[#EEF3FF] rounded-full text-center mx-auto w-[163px] h-[163px] mt-8 mb-10 p-2 xs:p-0"
             ref={targetRef3}
           >
             {visible2 && (
@@ -197,7 +197,7 @@ const Cards = (props) => {
         </div>
         <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300">
           <div
-            className="bg-[#EEF3FF] rounded-full text-center mx-auto p-2 w-[163px] h-[163px] my-8"
+            className="bg-[#EEF3FF] rounded-full text-center mx-auto p-2 w-[163px] h-[163px] mt-8 mb-10"
             ref={targetRef4}
           >
             {visible4 && (
@@ -217,8 +217,8 @@ const Cards = (props) => {
       <div className=" text-center">
         <a href="https://magreach.ir">
           <button
-            className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-3 text-base lg:text-xl px-24 md:px-48
-          hover:bg-[#2B2845] hover:text-white hover:inner-border-2 inner-border-white duration-500 font-PeydaBold "
+            className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-3 lg:my-28 text-base lg:text-2xl px-24 md:px-48
+          hover:bg-[#2B2845] hover:text-white duration-500 font-PeydaBold "
           >
             ورود به وب اپلیکیشن{" "}
           </button>
