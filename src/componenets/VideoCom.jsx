@@ -6,7 +6,7 @@ import ReactPlayer from "react-player";
 function VideoCom() {
   return (
     <div className="bg-[rgb(43,40,69)] w-full my-5 mt-10">
-      <div className=" w-4/5 lg:w-3/5 md:w-1/2 md:mx-auto md:py-4 py-6 mx-auto">
+      <div className=" w-4/5 lg:w-3/5 md:w-1/2 flex justify-center md:py-4 py-6 mx-auto">
         <div className="desktop-player">
           <ReactPlayer
             url={test}

@@ -17,7 +17,7 @@ const Hero = () => {
   return (
     <div className="text-black text-sm text- grid md:grid-cols-2 mt-24">
       <div>
-        <div  className=" lg:scale-110 lg:ml-10">
+        <div  className=" lg:scale-110 lg:ml-20">
           <Lottie options={defaultOptions} isClickToPauseDisabled />
         </div>
       </div>
