@@ -215,7 +215,7 @@ const Cards = (props) => {
         </div>
       </div>
       <div className=" text-center">
-        <a href="https://magreach.ir">
+        <a href="https://app.magreach.ir">
           <button
             className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-3 lg:my-28 text-base lg:text-2xl px-24 md:px-48
           hover:bg-[#2B2845] hover:text-white duration-500 font-PeydaBold "

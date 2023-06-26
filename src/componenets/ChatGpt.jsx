@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import chatgpt from "../img/magreachIconChatGpt.json";   
-import chatText from "../img/chatText.png";                      
+import chatgpt from "../img/magreachIconChatGpt.json";
+import chatText from "../img/chatText.png";
 
 import Lottie from "react-lottie";
 
@@ -75,7 +75,7 @@ function ChatGpt() {
             استفاده کنید<span>ChatGpt4</span>
           </p>
           <div className=" text-center">
-            <a href="https://magreach.ir">
+            <a href="https://app.magreach.ir">
               <button
                 className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-3 text-base lg:text-2xl px-24 md:px-56
           hover:bg-[#2B2845] hover:text-white duration-500 font-PeydaBold "

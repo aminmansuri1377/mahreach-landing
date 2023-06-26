@@ -17,7 +17,7 @@ const Hero = () => {
   return (
     <div className="text-black text-sm text- grid md:grid-cols-2 mt-24">
       <div>
-        <div  className=" lg:scale-110 lg:ml-20">
+        <div className=" lg:scale-110 lg:ml-20">
           <Lottie options={defaultOptions} isClickToPauseDisabled />
         </div>
       </div>
@@ -33,7 +33,7 @@ const Hero = () => {
             ما تجربه‌ای شگفت‌انگیز در مدیریت کمپین های تبلیغاتی برای شما فراهم
             میکنیم
           </p>
-          <a href="https://magreach.ir" className=" text-center">
+          <a href="https://app.magreach.ir" className=" text-center">
             <button
               className="lg:w-[600px] w-[350px] mx-auto border-2 border-[#2B2845] rounded-full py-3 justify-center text-sm md:text-xl lg:text-2xl
           hover:bg-[#2B2845] hover:text-white duration-500 font-PeydaBold "
