@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import chatgpt from "../img/magreachIconChatGpt.json";
-import chatText from "../img/chatText.png";
+import chatText from "../img/chatGptText.png";
 
 import Lottie from "react-lottie";
 
@@ -36,17 +36,14 @@ function ChatGpt() {
     },
   };
   return (
-    <div className=" lg:h-[700px] md:h-[750] h-[720px] mb-20 md:mb-5 lg:mb-0">
-      <div className=" grid md:grid-cols-2 ">
+    <div className=" ">
+      <div className=" md:flex mb-16 mt-0 md:mt-36">
         {/* <div ref={targetRef} className="mobile-player h-[1px] bg-black"></div> */}
-        <div
-          className="md:col-start-2 mt-10 md:mt-24 h-[500px]"
-          ref={targetRef}
-        >
+        <div className=" order-2 " ref={targetRef}>
           {visible && (
             <div>
-              <div className="desktop-player lg:ml-[-100px]">
-                <Lottie options={defaultOptions} height={500} width={950} />
+              <div className="desktop-player ">
+                <Lottie options={defaultOptions} height={450} width={900} />
               </div>
               <div className="mobile-player">
                 <Lottie options={defaultOptions} height={300} width={360} />
@@ -54,19 +51,9 @@ function ChatGpt() {
             </div>
           )}
         </div>
-        <div className=" mx-5 mt-[-200px] lg:mt-[-475px] md:mt-[-450px] md:col-start-1">
+        <div className=" mx-5 ">
           <img src={chatText} alt="/" className=" flex mx-auto" />
-          {/* <div className="mx-4 lg:mx-10" >
-            <h1 className="text-[#2B2845] text-2xl lg:text-5xl font-PeydaBold lg:text-end text-center">
-              کمپین بگیر و برای تولید
-            </h1>
-            <h1 className="text-[#2B2845] text-2xl lg:text-5xl font-PeydaBold lg:text-end text-center my-5">
-              محتوا بصورت رایگان از{" "}
-            </h1>
-            <h1 className="text-[#2B2845] text-2xl lg:text-5xl font-PeydaBold lg:text-end text-center my-5">
-              استفاده کن Chat GPT 4
-            </h1>
-          </div> */}
+
           <p className="lg:text-end md:px-5 lg:px-24 font-PeydaMedium text-center py-5 md:mt-5">
             در وب اپلیکیشن مگ ریچ بدون نیاز به نصب هیچ برنامه مجزایی به صورت
             رایگان و در کمترین زمان به Chat Gpt دسترسی دارید. شما میتونید برای
