@@ -51,26 +51,24 @@ function ChatGpt() {
             </div>
           )}
         </div>
-        <div className=" mx-5 ">
-          <img src={chatText} alt="/" className=" flex mx-auto" />
+        <div className=" mx-5 md:mx-10  lg:ml-44">
+          <img src={chatText} alt="/" className="" />
 
-          <p className="lg:text-end md:px-5 lg:px-24 font-PeydaMedium text-center py-5 md:mt-5">
+          <p className="lg:text-end w-5/5 font-PeydaMedium text-center py-5 md:mt-5">
             در وب اپلیکیشن مگ ریچ بدون نیاز به نصب هیچ برنامه مجزایی به صورت
             رایگان و در کمترین زمان به Chat Gpt دسترسی دارید. شما میتونید برای
             تولید محتوا، برنامه‌ریزی و تعیین استراتژی، تحلیل کمپین‌ها، هدفگذاری
             کمپین و... از تمام قابلیت های <br />
             استفاده کنید<span>ChatGpt4</span>
           </p>
-          <div className=" text-center">
-            <a href="https://app.magreach.ir">
-              <button
-                className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-3 text-base lg:text-2xl px-24 md:px-56
+          <a href="https://app.magreach.ir">
+            <button
+              className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-3 text-base lg:text-2xl w-full
           hover:bg-[#2B2845] hover:text-white duration-500 font-PeydaBold "
-              >
-                ورود به وب اپلیکیشن{" "}
-              </button>
-            </a>
-          </div>
+            >
+              ورود به وب اپلیکیشن{" "}
+            </button>
+          </a>
         </div>
       </div>
 
