@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import chatgpt from "../img/magreachIconChatGpt.json";
 import chatText from "../img/chatGptText.png";
+import GptPng from "../img/chatgpt.png";
 
 import Lottie from "react-lottie";
 
@@ -40,7 +41,7 @@ function ChatGpt() {
       <div className=" md:flex mb-16 mt-0 md:mt-36">
         {/* <div ref={targetRef} className="mobile-player h-[1px] bg-black"></div> */}
         <div className=" order-2 " ref={targetRef}>
-          {visible && (
+          {visible ? (
             <div>
               <div className="desktop-player ">
                 <Lottie options={defaultOptions} height={450} width={900} />
@@ -48,6 +49,10 @@ function ChatGpt() {
               <div className="mobile-player">
                 <Lottie options={defaultOptions} height={300} width={360} />
               </div>
+            </div>
+          ) : (
+            <div className="mobile-player">
+              <img src={GptPng} alt="//" />
             </div>
           )}
         </div>

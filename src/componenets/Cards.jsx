@@ -1,131 +1,13 @@
 import { useEffect, useRef, useState, useMemo } from "react";
-import Icon1 from "../img/Icon1.json";
-import Icon2 from "../img/Icon2.json";
-import Icon3 from "../img/Icon3.json";
+
+import Vector1 from "../img/Vector01.png";
+import Vector2 from "../img/Vector02.png";
+import Vector3 from "../img/Vector03.png";
+import Vector4 from "../img/Vector04.png";
 import chatgpticon from "../img/chatgpticon.json";
 import Lottie from "react-lottie";
 
 const Cards = (props) => {
-  const [visible1, setVisible1] = useState(false);
-  const targetRef1 = useRef(null);
-  const callbackFunction1 = (entries) => {
-    const [entry] = entries;
-    setVisible1(entry.isIntersecting);
-  };
-  const options1 = useMemo(() => {
-    return {
-      root: null,
-      threshold: 0.5,
-    };
-  }, []);
-  useEffect(() => {
-    const observer = new IntersectionObserver(callbackFunction1, options1);
-    const currentTarget1 = targetRef1.current;
-    if (currentTarget1) observer.observe(currentTarget1);
-    return () => {
-      if (currentTarget1) observer.unobserve(currentTarget1);
-    };
-  }, [targetRef1, options1]);
-
-  const [visible2, setVisible2] = useState(false);
-  const targetRef2 = useRef(null);
-  const callbackFunction2 = (entries) => {
-    const [entry] = entries;
-    setVisible2(entry.isIntersecting);
-  };
-  const options2 = useMemo(() => {
-    return {
-      root: null,
-      threshold: 0.5,
-    };
-  }, []);
-  useEffect(() => {
-    const observer2 = new IntersectionObserver(callbackFunction2, options2);
-    const currentTarget2 = targetRef2.current;
-    if (currentTarget2) observer2.observe(currentTarget2);
-    return () => {
-      if (currentTarget2) observer2.unobserve(currentTarget2);
-    };
-  }, [targetRef2, options2]);
-  const [visible3, setVisible3] = useState(false);
-  const targetRef3 = useRef(null);
-  const callbackFunction3 = (entries) => {
-    const [entry] = entries;
-    setVisible3(entry.isIntersecting);
-  };
-  const options3 = useMemo(() => {
-    return {
-      root: null,
-      threshold: 0.5,
-    };
-  }, []);
-  useEffect(() => {
-    const observer3 = new IntersectionObserver(callbackFunction3, options3);
-    const currentTarget3 = targetRef2.current;
-    if (currentTarget3) observer3.observe(currentTarget3);
-    return () => {
-      if (currentTarget3) observer3.unobserve(currentTarget3);
-    };
-  }, [targetRef3, options3]);
-
-  const [visible4, setVisible4] = useState(false);
-  const targetRef4 = useRef(null);
-  const callbackFunction4 = (entries) => {
-    const [entry] = entries;
-    setVisible4(entry.isIntersecting);
-  };
-  const options4 = useMemo(() => {
-    return {
-      root: null,
-      threshold: 0.5,
-    };
-  }, []);
-  useEffect(() => {
-    const observer4 = new IntersectionObserver(callbackFunction4, options4);
-    const currentTarget4 = targetRef4.current;
-    if (currentTarget4) observer4.observe(currentTarget4);
-    return () => {
-      if (currentTarget4) observer4.unobserve(currentTarget4);
-    };
-  }, [targetRef4, options4]);
-
-  const defaultOptions1 = {
-    loop: false,
-    autoplay: true,
-
-    animationData: Icon1,
-
-    rendererSettings: {
-      preserveAspectRatio: "1",
-    },
-  };
-  const defaultOptions2 = {
-    loop: false,
-    autoplay: true,
-    animationData: Icon2,
-    rendererSettings: {
-      preserveAspectRatio: "2",
-    },
-  };
-  const defaultOptions3 = {
-    loop: false,
-    autoplay: true,
-    animationData: Icon3,
-
-    rendererSettings: {
-      preserveAspectRatio: "3",
-    },
-  };
-  const defaultOptions4 = {
-    loop: false,
-    autoplay: true,
-    animationData: chatgpticon,
-
-    rendererSettings: {
-      preserveAspectRatio: "4",
-    },
-  };
-
   return (
     <div className=" w-full py-[3rem] px-4 bg-white">
       <div>
@@ -135,13 +17,8 @@ const Cards = (props) => {
       </div>
       <div className="max-w-[1240px] mx-auto grid md:grid-cols-4 gap-5">
         <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300">
-          <div
-            className="bg-[#EEF3FF] rounded-full text-center mx-auto w-[163px] h-[163px] mt-8 mb-10"
-            ref={targetRef1}
-          >
-            {visible1 && (
-              <Lottie options={defaultOptions3} height={150} width={150} />
-            )}
+          <div className="bg-[#EEF3FF] rounded-full text-center mx-auto px-10 py-10 mb-10">
+            <img src={Vector4} alt="4" />
           </div>
           <div className=" text-center">
             <h1 className="text-2xl font-bold font-PeydaBold">برنامه ریزی</h1>
@@ -153,15 +30,8 @@ const Cards = (props) => {
           </div>
         </div>
         <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300 ">
-          <div
-            className="bg-[#EEF3FF] rounded-full text-center mx-auto p-2 w-[163px] h-[163px] mt-8 mb-10"
-            ref={targetRef2}
-          >
-            {visible2 && (
-              <div className="mt-1 ml-1">
-                <Lottie options={defaultOptions2} height={140} width={140} />
-              </div>
-            )}
+          <div className="bg-[#EEF3FF] rounded-full text-center mx-auto px-8 py-8 mb-10">
+            <img src={Vector3} alt="4" />
           </div>
           <div className=" text-center">
             <h1 className="text-2xl font-bold font-PeydaBold">
@@ -174,15 +44,8 @@ const Cards = (props) => {
           </div>
         </div>
         <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300">
-          <div
-            className="bg-[#EEF3FF] rounded-full text-center mx-auto w-[163px] h-[163px] mt-8 mb-10 p-2 xs:p-0"
-            ref={targetRef3}
-          >
-            {visible2 && (
-              <div className="md:mt-3 mt-5">
-                <Lottie options={defaultOptions4} height={120} width={120} />
-              </div>
-            )}
+          <div className="bg-[#EEF3FF] rounded-full text-center mx-auto px-9 py-10 mb-10">
+            <img src={Vector2} alt="4" />
           </div>
           <div className=" text-center">
             <h1 className="text-2xl font-bold font-PeydaBold">
@@ -196,13 +59,8 @@ const Cards = (props) => {
           </div>
         </div>
         <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300">
-          <div
-            className="bg-[#EEF3FF] rounded-full text-center mx-auto p-2 w-[163px] h-[163px] mt-8 mb-10"
-            ref={targetRef4}
-          >
-            {visible4 && (
-              <Lottie options={defaultOptions1} height={150} width={150} />
-            )}
+          <div className="bg-[#EEF3FF] rounded-full text-center mx-auto px-10 py-8 mb-10">
+            <img src={Vector1} alt="4" />
           </div>
 
           <div className=" text-center">
