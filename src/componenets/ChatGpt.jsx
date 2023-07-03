@@ -52,7 +52,7 @@ function ChatGpt() {
             </div>
           ) : (
             <div className="mobile-player">
-              <img src={GptPng} alt="//" />
+              <img src={GptPng} alt="//" className=" scale-90" />
             </div>
           )}
         </div>
