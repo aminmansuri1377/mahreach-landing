@@ -15,8 +15,8 @@ const Cards = (props) => {
           چرا مگریچ؟
         </h1>
       </div>
-      <div className="max-w-[1240px] mx-auto grid md:grid-cols-4 gap-5">
-        <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300">
+      <div className="max-w-[1240px] mx-auto grid md:grid-cols-4 gap-5 md:gap-24">
+        <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300 my-20 md:my-0">
           <div className="bg-[#EEF3FF] rounded-full text-center mx-auto px-10 py-10 mb-10">
             <img src={Vector4} alt="4" />
           </div>
@@ -29,7 +29,7 @@ const Cards = (props) => {
             </p>
           </div>
         </div>
-        <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300 ">
+        <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300 mb-20 md:my-0">
           <div className="bg-[#EEF3FF] rounded-full text-center mx-auto px-8 py-8 mb-10">
             <img src={Vector3} alt="4" />
           </div>
@@ -43,7 +43,7 @@ const Cards = (props) => {
             </p>
           </div>
         </div>
-        <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300">
+        <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300 mb-20 md:my-0">
           <div className="bg-[#EEF3FF] rounded-full text-center mx-auto px-9 py-10 mb-10">
             <img src={Vector2} alt="4" />
           </div>
@@ -58,7 +58,7 @@ const Cards = (props) => {
             </p>
           </div>
         </div>
-        <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300">
+        <div className="bg-white w-full flex flex-col rounded-lg hover:scale-105 duration-300 mb-5">
           <div className="bg-[#EEF3FF] rounded-full text-center mx-auto px-10 py-8 mb-10">
             <img src={Vector1} alt="4" />
           </div>

@@ -39,17 +39,15 @@ const NewNavBar = ({ data, accountId }) => {
         <div className=" items-center md:bg-[#EDF2FF] bg-[#f7f6fa] py-4 justify-center flex ">
           <div className="">
             <div className=" text-center justify-center mx-auto flex my-2 mb-[-8px]">
-              {data ? (
+              {data && (
                 <img
                   src={data.avatar && data.avatar.value}
                   alt="avatar"
                   className="mx-auto rounded-full border-[1px] border-gray-700 h-8 w-8"
                 />
-              ) : (
-                <img className="h-8" src={Layer_1} alt="//" />
               )}
             </div>
-            <div className=" border-[1px] border-gray-700 rounded-full px-24 py-2">
+            <div className=" px-24 py-2">
               {data ? (
                 <h1 className="mt-1 font-PeydaBold">
                   عزیز به مگریچ خوش آمدی {data.name}
