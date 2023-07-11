@@ -38,3 +38,6 @@
   font-family: "PEYDA-BLACK";
   src: url("../public/font/Peyda-Black.ttf");
 }
+*  {
+  -webkit-tap-highlight-color: transparent !important
+} 
