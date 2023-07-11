@@ -24,7 +24,7 @@ const A = () => {
             options={defaultOptions}
             isClickToPauseDisabled
             height={260}
-            width={340}
+            width={330}
           />
         </div>
         <div>
