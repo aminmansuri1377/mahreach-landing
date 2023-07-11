@@ -37,7 +37,7 @@ function ChatGpt() {
     },
   };
   return (
-    <div className=" ">
+    <div className=" lg:px-10 ">
       <div className=" md:flex md:justify-between mb-16 mt-0 md:mt-36">
         {/* <div ref={targetRef} className="mobile-player h-[1px] bg-black"></div> */}
         <div className=" order-2 " ref={targetRef}>
