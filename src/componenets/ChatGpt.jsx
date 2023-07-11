@@ -38,13 +38,13 @@ function ChatGpt() {
   };
   return (
     <div className=" ">
-      <div className=" md:flex mb-16 mt-0 md:mt-36">
+      <div className=" md:flex md:justify-between mb-16 mt-0 md:mt-36">
         {/* <div ref={targetRef} className="mobile-player h-[1px] bg-black"></div> */}
         <div className=" order-2 " ref={targetRef}>
           {visible ? (
             <div>
               <div className="desktop-player ">
-                <Lottie options={defaultOptions} height={600} width={1100} />
+                <Lottie options={defaultOptions} height={550} width={900} />
               </div>
               <div className="mobile-player">
                 <Lottie options={defaultOptions} height={310} width={370} />
@@ -56,11 +56,11 @@ function ChatGpt() {
             </div>
           )}
         </div>
-        <div className=" mx-8 md:mx-0 lg:ml-28 md:mt-16">
-          <img src={chatText} alt="/" className="" />
+        <div className="md:mt-2 text-center mx-auto">
+          <img src={chatText} alt="/" className="w-3/4 mx-auto" />
 
           <p
-            className=" w-5/5 font-PeydaMedium text-[18px] lg:text-[22px] py-3 text-justify md:mt-5 leading-9"
+            className=" w-4/5 md:w-3/4 font-PeydaMedium text-[18px] lg:text-[22px] py-3 text-justify md:mt-5 leading-8 mx-auto"
             dir="rtl"
           >
             در وب اپلیکیشن مگ ریچ بدون نیاز به نصب هیچ برنامه مجزایی به صورت
@@ -73,7 +73,7 @@ function ChatGpt() {
           </p>
           <a href="https://app.magreach.ir">
             <button
-              className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-4 text-base lg:text-2xl w-full
+              className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-4 text-base lg:text-2xl w-4/5 md:w-3/4
           hover:bg-[#2B2845] hover:text-white duration-500 font-PeydaBold "
             >
               ورود به وب اپلیکیشن{" "}

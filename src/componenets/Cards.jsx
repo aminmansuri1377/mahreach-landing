@@ -22,7 +22,7 @@ const Cards = (props) => {
           </div>
           <div className=" text-center">
             <h1 className="text-2xl font-bold font-PeydaBold">برنامه ریزی</h1>
-            <p className="text-center font-PeydaMedium my-6 px-5 md:px-0 text-[20px]">
+            <p className="text-center font-PeydaMedium my-6 px-5 md:px-0 text-[18px]">
               با استفاده از تقویم محتوی، می‌توانید کمپین‌های خود را به بهترین
               شکل ممکن برنامه‌ریزی کرده و از بهترین زمان ممکن برای اجرای آن‌ها
               استفاده کنید
@@ -37,7 +37,7 @@ const Cards = (props) => {
             <h1 className="text-2xl font-bold font-PeydaBold">
               صرفه جویی در زمان
             </h1>
-            <p className="text-center font-PeydaMedium my-6 px-5 md:px-0 text-[20px]">
+            <p className="text-center font-PeydaMedium my-6 px-5 md:px-0 text-[18px]">
               با استفاده از پلتفرم ما، می‌توانید بدون ایجاد تأخیر و با صرف
               کمترین زمان ممکن کمپین تبلیغاتی خود را، راه اندازی کنید
             </p>
@@ -51,10 +51,13 @@ const Cards = (props) => {
             <h1 className="text-2xl font-bold font-PeydaBold">
               قابلیت هوش مصنوعی{" "}
             </h1>
-            <p className="text-center font-PeydaMedium my-6 px-5 md:px-0 text-[20px]">
-              دسترسی آسان و سریع و تعامل با ربات Chat Gpt در تمام جنبه های
-              مدیریت کمپین ها به شما کمک میکند و هیچ یک از سوالات شما را بی پاسخ
-              نخواهد گذاشت.
+            <p
+              className="text-center font-PeydaMedium my-6 px-5 md:px-0 text-[18px]"
+              dir="rtl"
+            >
+              دسترسی آسان و سریع و تعامل با ربات <span>Chat Gpt</span> در تمام
+              جنبه های مدیریت کمپین ها به شما کمک میکند و هیچ یک از سوالات شما
+              را بی پاسخ نخواهد گذاشت.
             </p>
           </div>
         </div>
@@ -65,7 +68,7 @@ const Cards = (props) => {
 
           <div className=" text-center">
             <h1 className="text-2xl font-bold font-PeydaBold">امنیت بالا</h1>
-            <p className="text-center font-PeydaMedium my-6 px-5 md:px-0 text-[20px]">
+            <p className="text-center font-PeydaMedium my-6 px-5 md:px-0 text-[18px]">
               ما برای حفظ اطلاعات شما از تکنولوژی امنیتی پیشرفته استفاده می‌کنیم
               تا هرگونه دسترسی غیرمجاز به اطلاعات شما جلوگیری شود
             </p>

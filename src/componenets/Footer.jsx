@@ -30,7 +30,7 @@ const Footer = (props) => {
         درباره ما
       </h1>
       <p
-        className=" text-[#FFFFFF] text-sm md:text-lg font-PeydaRegular text-justify mx-10 md:mx-48 pb-8 opacity-75"
+        className=" text-[#FFFFFF] text-sm md:text-lg font-PeydaRegular text-justify mx-10 md:mx-48 pb-16 opacity-75"
         dir="rtl"
       >
         پلتفرم آنلاین مگ ریچ با عنوان مدیریت کمپین های تبلیغاتی برای

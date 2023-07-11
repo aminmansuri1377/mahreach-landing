@@ -15,28 +15,31 @@ const Hero = () => {
   };
 
   return (
-    <div className="text-black text-sm text- grid md:grid-cols-2 mt-24">
+    <div className="text-black mt-24 md:flex md:justify-evenly md:w-11/12">
       <div>
-        <div className=" lg:scale-110 lg:ml-32">
+        <div className="md:w-4/5 md:scale-125 2xl:scale-100 mx-auto md:my-10">
           <Lottie options={defaultOptions} isClickToPauseDisabled />
         </div>
       </div>
-      <div className=" justify-center m-auto text-center md:pr-16 ">
-        <div className="mt-6 md:text-right text-center ">
-          <h1 className="text-black text-xl lg:text-[34px] font-PeydaBold lg:mt-[-100px]">
-            <span className="text-[#2B2845] text-3xl lg:text-[52px] md:p-4 font-PeydaBlack">
+      <div className="md:m-auto text-center md:w-4/6">
+        <div className="mt-6 text-center ">
+          <h1 className="text-black text-xl lg:text-[34px] 2xl:text-[28px] font-PeydaBold ">
+            <span className="text-[#2B2845] text-2xl lg:text-[54px] 2xl:text-[36px] font-PeydaBlack md:text-right">
               مگ ریچ{" "}
             </span>
             | مدیریت کمپین های تبلیغاتی
           </h1>
-          <p className="md:text-right text-center md:my-10 px-6 lg:px-2 pb-6 pt-2 font-PeydaMedium lg:w-[625px] text-base lg:text-[24px] leading-9">
+          <p className="md:text-right text-center md:my-10 md:pr-9 px-6 md:px-0 pb-6 pt-2 font-PeydaMedium text-base lg:text-[22px] leading-7 md:w-full">
             ما تجربه‌ای شگفت‌انگیز در مدیریت کمپین های تبلیغاتی برای شما فراهم
             میکنیم
           </p>
-          <a href="https://app.magreach.ir" className=" text-center">
+          <a
+            href="https://app.magreach.ir"
+            className=" text-center md:text-right"
+          >
             <button
-              className="lg:w-[620px] w-[350px] mx-auto border-2 border-[#2B2845] rounded-full py-4 justify-center text-sm md:text-xl lg:text-2xl
-          hover:bg-[#2B2845] hover:text-white duration-500 font-PeydaBold "
+              className="mx-auto md:w-11/12 w-4/5 border-2 border-[#2B2845] rounded-full py-4 justify-center text-sm md:text-xl lg:text-2xl
+          hover:bg-[#2B2845] hover:text-white duration-500 font-PeydaBold"
             >
               ورود به وب اپلیکیشن{" "}
             </button>
