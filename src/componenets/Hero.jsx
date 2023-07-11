@@ -17,7 +17,7 @@ const Hero = () => {
   return (
     <div className="text-black mt-24 md:flex md:w-11/12">
       <div>
-        <div className="md:w-11/12 px-2 md:scale-125 md:mx-auto md:my-10 ">
+        <div className="md:w-11/12 px-2 scale-125 md:mx-auto md:my-10 ">
           <Lottie options={defaultOptions} isClickToPauseDisabled />
         </div>
       </div>
@@ -29,7 +29,7 @@ const Hero = () => {
             </span>
             | مدیریت کمپین های تبلیغاتی
           </h1>
-          <p className=" text-center md:my-10 px-6 md:px-0 pb-6 pt-2 font-PeydaMedium text-base lg:text-[22px] leading-7">
+          <p className=" text-center md:my-10 px-8 md:px-10 pb-6 pt-2 font-PeydaMedium text-base lg:text-[22px] leading-7">
             ما تجربه‌ای شگفت‌انگیز در مدیریت کمپین های تبلیغاتی برای شما فراهم
             میکنیم
           </p>

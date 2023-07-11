@@ -23,9 +23,9 @@ const Cards = (props) => {
           <div className=" text-center">
             <h1 className="text-2xl font-bold font-PeydaBold">برنامه ریزی</h1>
             <p className="text-center font-PeydaMedium my-6 px-5 md:px-0 text-[18px]">
-              با استفاده از تقویم محتوی، می‌توانید کمپین‌های خود را به بهترین
-              شکل ممکن برنامه‌ریزی کرده و از بهترین زمان ممکن برای اجرای آن‌ها
-              استفاده کنید
+              با استفاده از تقویم محتوا، می‌توانید کمپین‌های خود را به بهترین
+              شکل برنامه‌ریزی کرده و از بهترین زمان برای اجرای آن‌ها استفاده
+              کنید
             </p>
           </div>
         </div>
@@ -70,7 +70,7 @@ const Cards = (props) => {
             <h1 className="text-2xl font-bold font-PeydaBold">امنیت بالا</h1>
             <p className="text-center font-PeydaMedium my-6 px-5 md:px-0 text-[18px]">
               ما برای حفظ اطلاعات شما از تکنولوژی امنیتی پیشرفته استفاده می‌کنیم
-              تا هرگونه دسترسی غیرمجاز به اطلاعات شما جلوگیری شود
+              تا از هرگونه دسترسی غیرمجاز به اطلاعات شما جلوگیری شود
             </p>
           </div>
         </div>

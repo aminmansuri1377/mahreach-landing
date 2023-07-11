@@ -56,11 +56,11 @@ function ChatGpt() {
             </div>
           )}
         </div>
-        <div className="md:mt-10 text-center mx-auto md:w-4/5">
+        <div className="md:mt-14 text-center mx-auto md:w-4/5">
           <img src={chatText} alt="/" className="w-3/4 mx-auto" />
 
           <p
-            className=" w-4/5 md:w-3/4 font-PeydaMedium text-[18px] lg:text-[22px] py-3 text-justify md:mt-5 leading-8 mx-auto"
+            className=" w-4/5 md:w-3/4 font-PeydaMedium text-base lg:text-[20px] py-0 text-justify md:mt-5 leading-7 mx-auto my-5 md:my-0"
             dir="rtl"
           >
             در وب اپلیکیشن مگ ریچ بدون نیاز به نصب هیچ برنامه مجزایی به صورت
@@ -73,7 +73,7 @@ function ChatGpt() {
           </p>
           <a href="https://app.magreach.ir">
             <button
-              className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-4 text-base lg:text-2xl w-4/5 md:w-3/4
+              className=" mt-4 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-4 text-base lg:text-2xl w-4/5 md:w-3/4
           hover:bg-[#2B2845] hover:text-white duration-500 font-PeydaBold "
             >
               ورود به وب اپلیکیشن{" "}
