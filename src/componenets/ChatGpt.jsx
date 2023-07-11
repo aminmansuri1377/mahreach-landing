@@ -60,7 +60,7 @@ function ChatGpt() {
           <img src={chatText} alt="/" className="w-3/4 mx-auto" />
 
           <p
-            className=" w-4/5 md:w-3/4 font-PeydaMedium text-base lg:text-[19px] py-0 text-justify md:mt-5 leading-7 mx-auto my-5 md:my-0"
+            className=" w-4/5 md:w-3/4 font-PeydaMedium text-base lg:text-[19px] py-0 text-justify md:mt-5 leading-6 md:leading-7 mx-auto my-5 md:my-0"
             dir="rtl"
           >
             در وب اپلیکیشن مگ ریچ بدون نیاز به نصب هیچ برنامه مجزایی به صورت
