@@ -43,11 +43,11 @@ function ChatGpt() {
         <div className=" order-2 " ref={targetRef}>
           {visible ? (
             <div>
-              <div className="desktop-player ">
-                <Lottie options={defaultOptions} height={550} width={900} />
+              <div className="desktop-player">
+                <Lottie options={defaultOptions} />
               </div>
               <div className="mobile-player">
-                <Lottie options={defaultOptions} height={310} width={370} />
+                <Lottie options={defaultOptions} />
               </div>
             </div>
           ) : (
@@ -56,7 +56,7 @@ function ChatGpt() {
             </div>
           )}
         </div>
-        <div className="md:mt-2 text-center mx-auto">
+        <div className="md:mt-10 text-center mx-auto md:w-4/5">
           <img src={chatText} alt="/" className="w-3/4 mx-auto" />
 
           <p
