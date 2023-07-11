@@ -24,13 +24,13 @@ const Footer = (props) => {
       </div>
       <div className=" w-4/5 mx-auto px-10 h-[0.3px] bg-[#FFFFFF]"></div>
       <h1
-        className=" text-[#FFFFFF] text-lg font-PeydaMedium text-start mx-5 md:mx-48 my-5 opacity-75"
+        className=" text-[#FFFFFF] text-lg font-PeydaMedium text-start mx-12 md:mx-48 my-5 opacity-75"
         dir="rtl"
       >
         درباره ما
       </h1>
       <p
-        className=" text-[#FFFFFF] text-sm md:text-lg font-PeydaRegular text-start mx-5 md:mx-48 pb-8 opacity-75"
+        className=" text-[#FFFFFF] text-sm md:text-lg font-PeydaRegular text-justify mx-10 md:mx-48 pb-8 opacity-75"
         dir="rtl"
       >
         پلتفرم آنلاین مگ ریچ با عنوان مدیریت کمپین های تبلیغاتی برای

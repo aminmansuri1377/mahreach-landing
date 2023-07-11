@@ -44,23 +44,23 @@ function ChatGpt() {
           {visible ? (
             <div>
               <div className="desktop-player ">
-                <Lottie options={defaultOptions} height={450} width={900} />
+                <Lottie options={defaultOptions} height={600} width={1100} />
               </div>
               <div className="mobile-player">
-                <Lottie options={defaultOptions} height={300} width={360} />
+                <Lottie options={defaultOptions} height={310} width={370} />
               </div>
             </div>
           ) : (
             <div className="mobile-player">
-              <img src={GptPng} alt="//" className=" scale-[0.8]" />
+              <img src={GptPng} alt="//" className=" scale-[0.9]" />
             </div>
           )}
         </div>
-        <div className=" mx-8 md:mx-16 lg:ml-44">
+        <div className=" mx-8 md:mx-0 lg:ml-28 md:mt-16">
           <img src={chatText} alt="/" className="" />
 
           <p
-            className="text-start w-5/5 font-PeydaMedium py-5 md:mt-5"
+            className=" w-5/5 font-PeydaMedium text-[18px] lg:text-[22px] py-3 text-justify md:mt-5 leading-9"
             dir="rtl"
           >
             در وب اپلیکیشن مگ ریچ بدون نیاز به نصب هیچ برنامه مجزایی به صورت
@@ -73,7 +73,7 @@ function ChatGpt() {
           </p>
           <a href="https://app.magreach.ir">
             <button
-              className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-3 text-base lg:text-2xl w-full
+              className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-4 text-base lg:text-2xl w-full
           hover:bg-[#2B2845] hover:text-white duration-500 font-PeydaBold "
             >
               ورود به وب اپلیکیشن{" "}

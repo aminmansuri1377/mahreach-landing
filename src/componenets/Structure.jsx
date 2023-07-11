@@ -15,7 +15,7 @@ const Structure = (props) => {
           <B />
         </div>
       </div>
-      <div className="text-white text-center justify-center m-auto p-16 md:p-32 lg:my-20">
+      <div className="text-white text-center justify-center m-auto py-16 px-10 md:p-32 lg:my-20">
         <h1 className="text-4xl font-PeydaBold my-4">تقویم محتوا</h1>
         <h2 className=" text-2xl font-PeydaRegular">
           خودتو برای همه رویدادها اماده کن
@@ -33,11 +33,11 @@ const Structure = (props) => {
         </div>
 
         <div className=" text-center m-auto lg:mt-16 xl:mb-10">
-          <div className="text-white text-center p-10 m-auto">
-            <h1 className=" font-PeydaBold lg:text-2xl my-5">
+          <div className="text-white text-center py-10 px-2 m-auto">
+            <h1 className=" font-PeydaBold text-3xl my-5">
               نرخ دهی انواع کمپین ها
             </h1>
-            <h2 className=" font-PeydaRegular lg:text-xl ">
+            <h2 className=" font-PeydaRegular text-2xl ">
               قیمت هرنوع کمپین رو مشخص کن
             </h2>
           </div>

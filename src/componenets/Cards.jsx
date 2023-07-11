@@ -22,7 +22,7 @@ const Cards = (props) => {
           </div>
           <div className=" text-center">
             <h1 className="text-2xl font-bold font-PeydaBold">برنامه ریزی</h1>
-            <p className="text-center font-PeydaMedium my-6">
+            <p className="text-center font-PeydaMedium my-6 px-5 md:px-0 text-[20px]">
               با استفاده از تقویم محتوی، می‌توانید کمپین‌های خود را به بهترین
               شکل ممکن برنامه‌ریزی کرده و از بهترین زمان ممکن برای اجرای آن‌ها
               استفاده کنید
@@ -37,7 +37,7 @@ const Cards = (props) => {
             <h1 className="text-2xl font-bold font-PeydaBold">
               صرفه جویی در زمان
             </h1>
-            <p className="text-center font-PeydaMedium my-6">
+            <p className="text-center font-PeydaMedium my-6 px-5 md:px-0 text-[20px]">
               با استفاده از پلتفرم ما، می‌توانید بدون ایجاد تأخیر و با صرف
               کمترین زمان ممکن کمپین تبلیغاتی خود را، راه اندازی کنید
             </p>
@@ -51,7 +51,7 @@ const Cards = (props) => {
             <h1 className="text-2xl font-bold font-PeydaBold">
               قابلیت هوش مصنوعی{" "}
             </h1>
-            <p className="text-center font-PeydaMedium my-6">
+            <p className="text-center font-PeydaMedium my-6 px-5 md:px-0 text-[20px]">
               دسترسی آسان و سریع و تعامل با ربات Chat Gpt در تمام جنبه های
               مدیریت کمپین ها به شما کمک میکند و هیچ یک از سوالات شما را بی پاسخ
               نخواهد گذاشت.
@@ -65,7 +65,7 @@ const Cards = (props) => {
 
           <div className=" text-center">
             <h1 className="text-2xl font-bold font-PeydaBold">امنیت بالا</h1>
-            <p className="text-center font-PeydaMedium my-6">
+            <p className="text-center font-PeydaMedium my-6 px-5 md:px-0 text-[20px]">
               ما برای حفظ اطلاعات شما از تکنولوژی امنیتی پیشرفته استفاده می‌کنیم
               تا هرگونه دسترسی غیرمجاز به اطلاعات شما جلوگیری شود
             </p>
@@ -75,7 +75,7 @@ const Cards = (props) => {
       <div className=" text-center">
         <a href="https://app.magreach.ir">
           <button
-            className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-3 lg:my-28 text-base lg:text-2xl px-24 md:px-48
+            className=" mt-6 md:mb-10 lg:mb-6 mb-5 border-2 border-[#2B2845] rounded-full py-4 lg:my-28 text-base lg:text-2xl px-24 md:px-48
           hover:bg-[#2B2845] hover:text-white duration-500 font-PeydaBold "
           >
             ورود به وب اپلیکیشن{" "}
