@@ -38,7 +38,7 @@ const Hero = () => {
             className=" text-center md:text-right"
           >
             <button
-              className="mx-auto w-4/5 border-2 border-[#2B2845] rounded-full py-4 justify-center text-sm md:text-xl lg:text-2xl
+              className="mx-auto w-4/5 border-2 border-[#2B2845] rounded-full py-4 justify-center text-base md:text-xl lg:text-2xl
           hover:bg-[#2B2845] hover:text-white duration-500 font-PeydaBold"
             >
               ورود به وب اپلیکیشن{" "}
